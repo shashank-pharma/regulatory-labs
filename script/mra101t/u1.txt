@@ -1,0 +1,371 @@
+@u1-01 What cGMP means | cGMP: introduction
+> Pick up a tablet and look at it. Is it the right medicine? Is the dose correct? Is it clean? You cannot tell by looking, and neither can a patient. That is why cGMP exists.
+* A patient cannot check a medicine by looking at it. The rules must do the checking.
+> cGMP means current Good Manufacturing Practice. It is the set of minimum requirements for the methods, the facilities and the controls used to manufacture, process, pack and hold a drug.
+- cGMP: minimum requirements for the methods, facilities and controls used to manufacture, process, pack and hold a drug
+> Its purpose is simple. Every batch must have the right identity, the right strength, the right quality and the right purity.
+- Purpose: right identity, strength, quality and purity in every batch
+> Now the small letter c. Current means the firm must use up-to-date technology and systems, not old practices.
+- Current: up-to-date technology and systems, not old practices
+> Here is the main idea. Quality is built into the process, step by step. Testing the final product alone is not enough.
+- Main idea: quality is built into the process; final testing alone is not enough
+> In the United States this has a strong legal effect. A drug that is not made as per cGMP is called adulterated, which means legally unfit. And this is true even if it passes every test.
+- Adulterated: legally unfit, because it was not made as per cGMP, even if it passes all tests
+> How did these rules grow? In 1962, the Kefauver-Harris Amendments made GMP a legal requirement. In 1963, FDA issued its first GMP rules. The present rules came in 1978. And from 2002 to 2004, a programme called cGMP for the 21st Century added risk-based and science-based thinking.
+|! Year | Step
+| 1962 | Kefauver-Harris Amendments make GMP a legal requirement
+| 1963 | FDA issues its first GMP rules
+| 1978 | The present rules (Parts 210 and 211)
+| 2002 to 2004 | cGMP for the 21st Century: risk-based, science-based
+> GMP guards against four main dangers: contamination, cross-contamination, mix-ups and human errors. Tap each one to look closer.
+- Contamination: something unwanted, such as dust or microbes, gets into the product
+- Cross-contamination: one product gets into another product
+- Mix-ups: the wrong material, label or product is used
+- Human errors: a person makes a mistake
+
+@u1-02 General rules and key words | US cGMP, Part 210
+> The US cGMP rules come in two parts. The first part is short and general. It tells you how the rules work, and what the words mean.
+* Part 210 = general provisions. Part 211 = finished pharmaceuticals.
+> First, the status. These rules are the minimum. If a firm does not follow them, the drug becomes adulterated.
+- Status: minimum requirements; not following them makes the drug adulterated
+> Who must follow them? All drug products. Biologics and combination products must follow them too. One group is exempt from the finished-product rules: investigational drugs in Phase 1. They follow a separate FDA guidance.
+- Applies to: all drug products, and also biologics and combination products
+- Exempt: Phase 1 investigational drugs; they follow a separate FDA guidance
+> Now the key words. A batch, or lot, is a specific quantity made in one manufacturing cycle. A component is any ingredient used in the drug. In-process material is material that is partly processed during manufacture.
+- Batch or lot: a specific quantity made in one manufacturing cycle
+- Component: any ingredient used in the drug
+- In-process material: material partly processed during manufacture
+> Quarantine means materials are held separately until they are approved. And the unit that takes quality decisions is the Quality Control Unit, the QCU.
+- Quarantine: materials held separately until they are approved
+- Quality Control Unit: the QCU, responsible for quality decisions
+> Yield is spoken of in three ways. Theoretical yield is what you should get. Actual yield is what you really got. Percentage yield compares the two.
+- Theoretical yield: what you should get
+- Actual yield: what you really got
+- Percentage yield: actual compared with theoretical
+> And acceptance criteria are the limits a result must meet. Inside the green band, accept it. Outside, do not.
+- Acceptance criteria: the limits a result must meet
+
+@u1-03 The factory: gate, people, building, machines | US cGMP, Part 211, Subparts A to D
+> This is our factory. The rules for finished medicines have eleven subparts, A to K. We will walk through them room by room, so that each letter becomes a place you can remember.
+|! Subpart | Title
+| A | General Provisions
+| B | Organization and Personnel
+| C | Buildings and Facilities
+| D | Equipment
+| E | Control of Components, Containers and Closures
+| F | Production and Process Controls
+| G | Packaging and Labeling Control
+| H | Holding and Distribution
+| I | Laboratory Controls
+| J | Records and Reports
+| K | Returned and Salvaged Drug Products
+> Start at the gate, with Subpart A, General Provisions. It gives the scope: the minimum cGMP for preparing finished drug products for humans and animals.
+# A: General Provisions
+- Scope: minimum cGMP for finished drug products for humans and animals
+> Subpart B is Organization and Personnel. The most powerful desk in this room is the Quality Control Unit. It can approve or reject all materials, procedures and batches, and its responsibilities must be written down.
+# B: Organization and Personnel
+- Quality Control Unit: authority to approve or reject all materials, procedures and batches; duties written down
+> Everyone needs the right education, training and experience, with regular GMP training. They wear clean clothing and protective gear. A sick person, or someone with an open wound, is kept away from the product. Consultants must be qualified too, and their details are recorded.
+- Personnel: right education, training and experience; regular GMP training; clean clothing and protective gear
+- Sick person: kept away from the product, and so is anyone with an open wound
+- Consultants: qualified, with their details recorded
+> Subpart C is Buildings and Facilities. The building has a suitable size, and separate defined areas for receipt, quarantine, storage, production, packaging and the lab. Separate areas prevent mix-ups.
+# C: Buildings and Facilities
+- Design: suitable size; separate areas for receipt, quarantine, storage, production, packaging and lab
+> Then the utilities: lighting, ventilation, air filtration with HEPA filters, dust control, plumbing and washing facilities. Sanitation and maintenance follow written procedures. Aseptic areas go further: smooth surfaces, controlled temperature and humidity, and environmental monitoring.
+- Utilities: lighting, ventilation, air filtration (dust control, HEPA filters), plumbing, washing facilities
+- Sanitation and maintenance: written procedures
+- Aseptic area: smooth surfaces, controlled temperature and humidity, environmental monitoring
+> Subpart D is Equipment. It must suit its use and be easy to clean. A surface that touches the product must not react with it, must not add anything to it, and must not absorb anything from it.
+# D: Equipment
+- Contact surface: must not react with the product, add to it or absorb from it
+- Equipment design: suitable for its use and easy to clean
+> Cleaning and maintenance follow written procedures, and are recorded in an equipment cleaning log. Computers are calibrated, checked and backed up, and access to them is controlled. And for injectables, filters that release fibres are not used.
+- Cleaning log: cleaning and maintenance by written procedure, with records
+- Computers: calibrated, checked, backed up, access controlled
+- Filters: fibre-releasing filters are not used for injectables
+
+@u1-04 The factory: materials, production, packing | US cGMP, Part 211, Subparts E to G
+> A truck brings new material. This is Subpart E, the control of components, containers and closures. Each lot is checked on arrival, and then it waits in quarantine.
+# E: Components, Containers and Closures
+- Receipt: each lot is checked on arrival and kept in quarantine
+> Next comes testing: at least one identity test for each lot. The supplier's certificate of analysis can be accepted only after the supplier has been validated.
+- Identity test: at least one per lot
+- Certificate of analysis: the supplier's CoA is accepted only after the supplier is validated
+> Once approved, the oldest approved stock is used first. That is FIFO: first in, first out. After long storage, materials are tested again. Rejected materials are identified and kept separately. And containers and closures must not affect the quality of the drug.
+- FIFO: first in, first out; the oldest approved stock is used first; retest after long storage
+- Rejected materials: identified and kept separately
+- Containers and closures: must not affect drug quality
+> Subpart F is Production and Process Controls. Every step has a written procedure, approved by the QCU. If something is done differently, that is a deviation, and it is recorded and justified.
+# F: Production and Process Controls
+- Written procedures: approved by the QCU
+- Deviation: always recorded and justified
+> Watch the weighing. One person weighs, and a second person checks. At each phase the yield is calculated. And every production phase has a time limit.
+- Weighing: checked by a second person
+- Yield: calculated at each phase
+- Time limits: set for production phases
+> While the batch is made, in-process controls check the weight, hardness, disintegration and content uniformity. Sterilisation processes are validated, to control microbes. And reprocessing is allowed only by approved procedures.
+- In-process controls: weight, hardness, disintegration, content uniformity
+- Microbial control: sterilisation processes are validated
+- Reprocessing: only by approved procedures
+> Subpart G is Packaging and Labeling Control. Labels are examined before use, stored separately and issued under control. Afterwards, the labels issued, used and returned are counted, and they must match. This is label reconciliation.
+# G: Packaging and Labeling Control
+- Labels: examined before use, stored separately, issued under control
+- Label reconciliation: labels issued, used and returned are counted and must match
+> Before each batch there is a line clearance, so nothing from the last batch stays behind. OTC products get tamper-evident packaging. And the expiry date is based on stability data.
+- Line clearance: before each batch
+- Tamper-evident pack: for OTC products
+- Expiry date: based on stability data
+
+@u1-05 The factory: store, lab, records, returns | US cGMP, Part 211, Subparts H to K
+> Subpart H is Holding and Distribution. Finished goods stay in quarantine until the QCU releases them, and they are kept in proper storage conditions. The oldest stock is shipped first, and the system must allow a recall when it is needed.
+# H: Holding and Distribution
+- Warehousing: quarantine until QCU release; proper storage conditions
+- Distribution: oldest stock is shipped first; the system allows recall
+> Subpart I is Laboratory Controls. The lab needs scientifically sound specifications, sampling plans and test methods, and calibrated instruments. Each batch is tested before release, with validated methods.
+# I: Laboratory Controls
+- Laboratory: sound specifications, sampling plans and test methods; calibrated instruments
+- Release: each batch is tested before release, using validated methods
+> The lab also runs a stability programme, to support the expiry date. Some products need special tests: sterility and pyrogen testing for injectables, and dissolution for modified-release products. And reserve samples are kept for one year after expiry.
+- Stability programme: supports the expiry date
+- Special testing: sterility and pyrogen for injectables; dissolution for modified-release products
+- Reserve samples: kept for 1 year after expiry
+> Subpart J is Records and Reports. Records are kept for at least one year after the batch expires. Two records matter most. The master production and control record is the master recipe for the product. The batch production and control record shows how each batch was actually made.
+# J: Records and Reports
+- Retention: at least 1 year after batch expiry
+- Master record: MPCR, the master recipe for the product
+- Batch record: BPCR, how each batch was actually made
+> The QCU reviews each batch record before release. Any out of specification result must be fully investigated. The annual product review is a yearly quality review of each product. Lab records, distribution records and complaint files are kept here too.
+- Record review: the QCU reviews each batch record before release
+- OOS: out-of-specification results are fully investigated
+- Annual product review: a yearly quality review of each product
+- Other records: lab records, distribution records, complaint files
+> Subpart K is for returned and salvaged drug products. Returned goods are held and tested, and destroyed if quality is doubtful. Salvaged products went through fire, flood or extreme heat. They are not sold unless testing proves their quality.
+# K: Returned and Salvaged Products
+- Returned goods: held and tested; destroyed if quality is doubtful
+- Salvaged products: exposed to fire, flood or extreme heat; not sold unless testing proves their quality
+> And if a firm does not follow all this? The steps get heavier each time. First a Form 483. Then a warning letter. Then an import alert. And then a consent decree, a seizure or an injunction.
+# If the rules are not followed
+- Form 483: the first step
+- Warning letter: the second step
+- Import alert: the third step
+- Consent decree: or seizure, or injunction; the heaviest step
+
+@u1-06 Europe: nine pillars | EC principles of GMP, Articles 6 to 14
+> Now we travel to Europe. In 1991, Directive 91/356 set the GMP principles for human medicines in the European Community. The aim was one common GMP standard for all member states.
+- Directive 91/356/EEC: 1991, GMP principles for human medicines
+- Aim: one common GMP standard for all Member States
+> It was replaced in 2003 by Directive 2003/94, which kept the same articles and added investigational medicinal products. That one, too, was later replaced, by a directive of 2017. The detailed guidance is the EU GMP Guide, EudraLex Volume 4. Each article matches one chapter. Picture articles 6 to 14 as nine pillars under one roof.
+- Later versions: 2003/94/EC (same articles, adds investigational products); since 31 January 2022, Directive (EU) 2017/1572
+- Detailed guidance: EU GMP Guide, EudraLex Volume 4; each article matches one chapter
+> Article 6 is the quality assurance system. The manufacturer must set up an effective system, with the active participation of management, and of staff from all departments.
+- Article 6: Quality Assurance System; an effective QA system with active participation of management and all departments
+> Article 7 is personnel. Each site has enough competent, qualified staff. Managers and supervisors have job descriptions, and so does the Qualified Person, the QP, who certifies each batch before release. There is an organisation chart, sufficient authority for each role, initial and continuing training, and hygiene programmes for health, hygiene and clothing.
+- Article 7: Personnel; enough qualified staff, job descriptions, organisation chart, authority, initial and continuing training, hygiene programmes
+- Qualified Person: the QP certifies each batch before release
+> Article 8 is premises and equipment. They are located, designed, built and maintained to suit the work. The layout reduces the risk of errors and allows effective cleaning. Critical premises and equipment are qualified, which means proven fit for use.
+- Article 8: Premises and Equipment; located, designed, built and maintained for the work; layout reduces errors and allows cleaning; critical items are qualified
+> Article 9 is documentation: specifications, manufacturing formulae, instructions, procedures and records, all clear, error-free and up to date. Batch documents let you trace the full history of each batch. They are kept for at least one year after expiry, or five years after QP certification, whichever is longer. Electronic systems are validated, the data is protected, every change is recorded, and the data stays readable.
+- Article 9: Documentation; clear, error-free, up to date; batch documents trace the full history of each batch
+- Keep for: 1 year after expiry or 5 years after QP certification, whichever is longer
+- Electronic systems: validated, protected, every change recorded, readable when needed
+> Article 10 is production. It follows pre-established instructions and GMP, with enough resources for in-process controls, and with measures against cross-contamination and mix-ups. New processes and important changes are validated, and critical steps are revalidated regularly.
+- Article 10: Production; pre-established instructions, in-process controls, no cross-contamination or mix-ups, validation and regular revalidation
+> Article 11 is quality control. This department is independent of production, and a qualified person heads it. It tests starting materials, packaging materials, intermediates and finished products. Release looks at the test results plus production conditions, in-process results and the documents. Samples of finished batches are kept for one year after expiry, and samples of starting materials for two years after product release.
+- Article 11: Quality Control; independent of production, headed by a qualified person; tests starting materials, packaging, intermediates and finished products
+- Batch release: test results plus production conditions, in-process results and document review
+- Retention samples: finished batches 1 year after expiry; starting materials 2 years after product release
+> Article 12 is work contracted out. There is a written contract between the contract giver and the contract acceptor. It fixes each side's responsibilities, including GMP, and how the QP certifies batches. The acceptor cannot sub-contract without written permission, must follow GMP, and must accept inspections.
+- Article 12: Work Contracted Out; written contract with each party's duties and how the QP certifies batches
+- Contract acceptor: follows GMP, accepts inspections, no sub-contracting without written permission
+> Article 13 is complaints and product recall: a system to record and investigate complaints, and a system to recall products promptly, at any time. The authority is told about any defect that may lead to a recall. And article 14 is self-inspection: repeated checks that GMP is followed, with corrective measures proposed and records kept.
+- Article 13: Complaints and Product Recall; record and investigate complaints, recall promptly at any time, inform the authority (with countries of destination where possible)
+- Article 14: Self-Inspection; repeated checks, corrective measures, records
+
+@u1-07 WHO: one guide for the whole world | WHO cGMP guidelines
+> How does the World Health Organization see GMP? It is the part of quality management which makes sure that products are consistently produced and controlled, to the quality standards suited to their intended use.
+- WHO GMP: the part of quality management that ensures products are consistently produced and controlled to quality standards suited to their intended use
+> The first WHO text came in 1968, and the World Health Assembly adopted it in 1969. It was linked to the WHO Certification Scheme for medicines in international trade. The current core text is WHO GMP: Main Principles for Pharmaceutical Products, from 2014.
+|! Year | Step
+| 1968 | First WHO GMP text
+| 1969 | Adopted by the World Health Assembly; linked to the WHO Certification Scheme
+| 2014 | Current core text: Main Principles for Pharmaceutical Products
+> WHO GMP is guidance. It becomes legally binding only when a country adopts it.
+- Nature: guidance; legally binding only when a country adopts it
+> Where is it used? In countries without their own GMP law. In the WHO-GMP certificate and the certificate of pharmaceutical product, which are export certificates. And in the WHO Prequalification Programme, which approves suppliers for United Nations procurement. In India, the revised Schedule M of 2023 is aligned with WHO GMP.
+- Used by: countries without their own GMP law
+- Export certificates: WHO-GMP certificate and COPP (Certificate of Pharmaceutical Product)
+- Prequalification: approves suppliers for UN procurement
+- India: revised Schedule M (2023) is aligned with WHO GMP
+> The text has seventeen sections. Take them in four groups. The first group is the system. The quality system covers management responsibility, quality risk management, product quality review, change control and CAPA. The GMP section gives the basic rules: validated processes, trained staff, clear instructions, records and a recall system. Qualification and validation need a validation master plan.
+# Group 1: the system
+- Pharmaceutical Quality System: management responsibility, quality risk management, product quality review, change control, CAPA
+- GMP: defined and validated processes, trained staff, clear written instructions, records, recall system
+- Qualification and validation: validation master plan, DQ/IQ/OQ/PQ, process, cleaning and method validation, revalidation
+> The second group is people. There are three key persons: the head of production, the head of QC, and the authorized person who releases batches. The two heads are independent of each other. Training is initial and continuing, and its effect is checked. For hygiene, health is checked, nobody eats or smokes in production areas, and everyone wears protective clothing.
+# Group 2: people
+- Personnel: head of production, head of QC, authorized person (releases batches); production and QC heads are independent
+- Training: initial and continuing; effectiveness is checked
+- Personal hygiene: health checks, no eating or smoking in production areas, protective clothing
+> The third group is places and things. Everything is kept clean: premises, equipment, materials and people. Penicillins, hormones and cytotoxics need dedicated facilities. Equipment is easy to clean, calibrated, and has status labels. Materials come from approved suppliers, wait in quarantine, are tested, and are used by FEFO: first expiry, first out.
+# Group 3: places and things
+- Sanitation and hygiene: clean premises, equipment, materials and people
+- Premises: separate areas; dedicated facilities for penicillins, hormones and cytotoxics
+- Equipment: easy to clean, calibrated, status labels
+- Materials: approved suppliers, quarantine, testing, FEFO (first expiry, first out), control of rejected and returned materials
+> The fourth group is daily work and checking. Documentation means good documentation practice, master formulae, batch records and SOPs. Production follows SOPs, with line clearance and yield reconciliation. Quality control is independent, with a stability programme and retention samples.
+# Group 4: daily work and checking
+- Documentation: good documentation practice, master formulae, batch records, SOPs; kept 1 year after expiry
+- Production: follow SOPs, prevent cross-contamination, line clearance, yield reconciliation
+- Quality control: independent QC, release by the authorized person, stability programme, retention samples, OOS investigation
+> Contract work has a written contract. Complaints and recalls have a clear procedure. And self-inspection includes supplier audits.
+- Contract work: written contract; defined roles of contract giver and accepter
+- Complaints: written procedure, designated person, every quality defect investigated
+- Recalls: quick and effective, inform the national authority, check effectiveness
+- Self-inspection: regular self-inspection, quality audits, supplier audits and approval
+
+@u1-08 GAMP 5: how much to trust a computer | GAMP 5: concepts and categories
+> A modern factory runs on computers. How do we trust them? GAMP 5 answers this question. The name means Good Automated Manufacturing Practice, version 5. It is published by ISPE, and its subject is a risk-based approach to compliant GxP computerized systems.
+- GAMP 5: Good Automated Manufacturing Practice, version 5: "A Risk-Based Approach to Compliant GxP Computerized Systems"; published by ISPE
+> GAMP 5 came out in 2008, and the second edition in 2022. It is industry guidance, not law, and it helps companies meet the US Part 11 rule and the European Annex 11. It protects three things: patient safety, product quality and data integrity.
+- Versions: 2008, and the Second Edition in 2022
+- Purpose: a risk-based approach to validating computerised systems used in GxP work
+- Nature: industry guidance, not law; helps meet Part 11 and EU Annex 11
+- Focus: patient safety, product quality, data integrity
+> There are five key concepts. One: understand the product and process, so you know which functions are critical. Two: use a life cycle approach within a quality system, from concept to retirement. Three: scale the work; effort depends on risk, complexity and novelty. Four: use science-based quality risk management. Five: leverage the supplier, and reuse its documents and testing.
+# Five key concepts
+- Product and process understanding: know which functions are critical
+- Life cycle approach: within a QMS, control the system from concept to retirement
+- Scalable activities: effort depends on risk, complexity and novelty
+- Quality risk management: science-based (ICH Q9)
+- Supplier involvement: reuse supplier documents and testing
+> How much effort does a system need? Look at its category. Category 1 is infrastructure software: the operating system, the database, the antivirus. It needs the lowest effort.
+|! Category | Type | Examples | Effort
+| 1 | Infrastructure software | Operating system, database, antivirus | Lowest
+> Category 3 is non-configured products, such as the firmware in a balance or a pH meter. Low effort. Category 4 is configured products, such as LIMS, CDS, ERP, MES and SCADA. Medium effort.
+|! Category | Type | Examples | Effort
+| 3 | Non-configured products | Balance or pH meter firmware, simple instrument software | Low
+| 4 | Configured products | LIMS, CDS, ERP (SAP), MES, SCADA | Medium
+> Category 5 is custom software: in-house programs, custom macros and complex spreadsheets. This needs the highest effort.
+|! Category | Type | Examples | Effort
+| 5 | Custom applications | In-house programs, custom macros, complex spreadsheets | Highest
+- Category 1: infrastructure software; lowest effort
+- Category 3: non-configured products; low effort
+- Category 4: configured products; medium effort
+- Category 5: custom applications; highest effort
+> And where is category 2? It was firmware, and GAMP 5 removed it. Hardware has its own two categories. Category 1 is standard hardware, and category 2 is custom-built hardware.
+- Category 2: firmware; removed in GAMP 5
+- Hardware: category 1 is standard, category 2 is custom-built
+
+@u1-09 GAMP 5: the V-model and the risk steps | GAMP 5: life cycle, risk, operation
+> Every computer system has a life in four phases: concept, project, operation and retirement. To build and check it properly, we use the V-model.
+- Life cycle: concept, project, operation, retirement
+> Walk down the left side. First, the user requirements specification: what do we need? Next, the functional specification: what will the system do? At the bottom, the design or configuration specification: how is it built?
+- URS: User Requirements Specification
+- FS: Functional Specification
+- DS: Design or Configuration Specification
+> Now climb the right side. Installation qualification tests the design specification. Operational qualification tests the functional specification. And performance qualification tests the user requirements. Each specification is tested by its matching partner, and a traceability matrix links each requirement to its test.
+- IQ: Installation Qualification, tests the design specification
+- OQ: Operational Qualification, tests the functional specification
+- PQ: Performance Qualification, tests the user requirements
+- Traceability matrix: links each requirement to its test
+> Risk tells us where to look hardest. Five steps. Step 1: the initial risk assessment and GxP impact. Step 2: identify the functions that affect patient safety, product quality or data integrity. Step 3: assess each function for severity, probability and detectability. Step 4: implement and verify the controls. Step 5: review the risks and monitor the controls.
+# Quality risk management in 5 steps
+- Step 1: initial risk assessment and GxP impact
+- Step 2: identify functions affecting patient safety, product quality or data integrity
+- Step 3: functional risk assessment: severity, probability, detectability
+- Step 4: implement and verify controls
+- Step 5: review risks and monitor controls
+> Who does what? The process owner owns the business process. The system owner keeps the system running. Subject matter experts, the quality unit and the supplier support them.
+- Process owner: owns the business process
+- System owner: keeps the system running
+- Other roles: subject matter experts (SMEs), quality unit, supplier
+> During operation, many controls stay on duty: change control, incident management and CAPA, periodic review, security and access control, the audit trail, backup and restore, business continuity, and archiving.
+- Operation controls: change control, incident management and CAPA, periodic review, security and access control, audit trail, backup and restore, business continuity, archiving
+> And the data itself must follow ALCOA plus. Attributable, legible, contemporaneous, original and accurate. The plus adds complete, consistent, enduring and available.
+- ALCOA+: Attributable, Legible, Contemporaneous, Original, Accurate; plus Complete, Consistent, Enduring, Available
+> The second edition, from 2022, added new ideas: critical thinking, alignment with Computer Software Assurance, agile development, cloud software, artificial intelligence and machine learning, and automated testing.
+- Second Edition (2022): critical thinking, Computer Software Assurance (CSA), agile, cloud/SaaS, AI/ML, automated testing
+
+@u1-10 Devices: GHTF and the four risk classes | Medical devices and IVDs: GHTF
+> Not everything that treats a patient is a drug. In 1992, the Global Harmonization Task Force, GHTF, was formed to harmonise medical device regulation. It had five founding members: the European Union, the USA, Canada, Japan and Australia. Both regulators and industry took part.
+- GHTF: Global Harmonization Task Force, formed in 1992 to harmonise device regulation
+- Founding members: EU, USA, Canada, Japan, Australia; regulators and industry
+> In 2012 it was replaced by IMDRF, the International Medical Device Regulators Forum, which has regulators only. India's Medical Devices Rules of 2017 are based on GHTF: the classes A to D, the Essential Principles, and an ISO 13485 quality system.
+- IMDRF: replaced GHTF in 2012; regulators only
+- India: Medical Devices Rules, 2017 are based on GHTF (Classes A to D, Essential Principles, ISO 13485 QMS)
+> What is a medical device? It is an instrument, implant, machine, software or similar article, used for diagnosis, prevention, monitoring or treatment. It does not act mainly by pharmacological, immunological or metabolic means. An in vitro diagnostic device, an IVD, tests specimens such as blood, urine or tissue, outside the body.
+- Medical device: instrument, implant, machine, software or similar article for diagnosis, prevention, monitoring or treatment; does not act mainly by pharmacological, immunological or metabolic means
+- IVD: a reagent, kit or instrument that tests specimens (blood, urine, tissue) outside the body
+> GHTF worked through five study groups. Group 1 handled pre-market evaluation. Group 2, post-market surveillance and vigilance. Group 3, quality management systems. Group 4, auditing. And group 5, clinical safety and performance.
+|! Group | Area | Main guidance
+| SG1 | Pre-market evaluation | Definitions, Essential Principles, classification, conformity assessment, STED
+| SG2 | Vigilance | Adverse event reporting, NCAR exchange
+| SG3 | Quality systems | Process validation, risk management in QMS, CAPA
+| SG4 | Auditing | Regulatory auditing of manufacturers' QMS (base of MDSAP)
+| SG5 | Clinical | Clinical evidence, clinical evaluation, post-market clinical follow-up
+> Devices sit on four steps of risk. Class A is low risk: bandages and tongue depressors. Class B is low to moderate: hypodermic needles and suction equipment. Class C is moderate to high: ventilators and bone fixation plates. Class D is high risk: heart valves and implantable defibrillators.
+- Class A: low risk; bandages, tongue depressors
+- Class B: low to moderate risk; hypodermic needles, suction equipment
+- Class C: moderate to high risk; ventilators, bone fixation plates
+- Class D: high risk; heart valves, implantable defibrillators
+> IVDs climb the same steps. Class A: specimen containers and culture media. Class B: a pregnancy self-test. Class C: a blood glucose self-test and a rubella test. Class D: blood screening for HIV, hepatitis B and hepatitis C, and ABO blood grouping.
+|! Class | IVD examples
+| A | Specimen containers, culture media
+| B | Pregnancy self-test
+| C | Blood glucose self-test, rubella test
+| D | HIV, HBV, HCV blood screening; ABO blood grouping
+
+@u1-11 Study Group 1: proving a device is safe | GHTF SG1 guidance
+> Study Group 1 wrote the rules used before a device is sold. First, the Essential Principles. The device must be safe, with risks reduced as far as possible, and its benefits must outweigh its risks.
+# Essential Principles
+- Safe: risks reduced as far as possible; benefits outweigh risks
+> It must perform as claimed throughout its lifetime, including transport and storage. The design and manufacturing principles cover biocompatibility, sterility and infection control, measuring accuracy, radiation, software, electrical and mechanical safety, lay users and labelling. Clinical evidence and recognised standards support the proof.
+- Performs as claimed: throughout its lifetime, including transport and storage
+- Design and manufacturing principles: biocompatibility, sterility and infection control, measuring accuracy, radiation, software, electrical and mechanical safety, lay users, labelling
+- Support: clinical evidence and recognised standards (ISO 13485, ISO 14971)
+> Second, classification. The manufacturer applies a set of rules. How long does the device touch the body? Under 60 minutes is transient. From 60 minutes to 30 days is short-term. Over 30 days is long-term.
+# Classification
+- Transient: under 60 minutes of contact
+- Short-term: 60 minutes to 30 days
+- Long-term: over 30 days
+> Is it invasive? Is it active or non-active? Which body part does it touch? The heart and the central nervous system mean a higher class. For IVDs, look at the individual risk and the public health risk, the intended user, because self-testing is higher risk, and the importance of the result. If more than one rule applies, the highest class is used.
+- Other device factors: invasiveness, active or non-active, body part touched (heart and central nervous system: higher class)
+- IVD factors: individual risk, public health risk, intended user (self-testing is higher risk), importance of the result
+- Highest class wins: if more than one rule applies
+> Third, conformity assessment. This is the check that the device meets the Essential Principles. The manufacturer does it, plus the regulator or a conformity assessment body. It has five elements: the quality system, the post-market surveillance system, the STED, the Declaration of Conformity, and registration.
+# Conformity assessment
+- Conformity assessment: the check that the device meets the Essential Principles; by the manufacturer plus the regulator or a CAB (Conformity Assessment Body)
+- Five elements: QMS, post-market surveillance system, STED, Declaration of Conformity, registration
+> Control increases with the class. Class A is mostly self-declaration. Class D needs a full pre-market review, plus an audit of the quality system.
+- Class A control: mostly self-declaration
+- Class D control: full pre-market review plus QMS audit
+> Fourth, the STED, the Summary Technical Documentation. It holds the device description, the Essential Principles checklist, a risk management summary, design and manufacturing information, verification and validation results, clinical evidence, labelling and the Declaration of Conformity. Its purpose is one common format, accepted by many regulators.
+# STED
+- STED: Summary Technical Documentation; one common format accepted by many regulators
+- Contents: device description, Essential Principles checklist, risk management summary, design and manufacturing information, verification and validation results, clinical evidence, labelling, Declaration of Conformity
+
+@u1-12 Study Groups 2 to 5: watching over a device | GHTF SG2 to SG5 guidance
+> Study Group 2 is about vigilance. You report an adverse event when a device problem caused, or could cause, death or a serious deterioration in health.
+# SG2: Vigilance
+- Report when: a device problem caused, or could cause, death or serious deterioration in health
+> The clock depends on the harm. A serious public health threat: 2 days. A death or serious deterioration: 10 days. Others: 30 days.
+- 2 days: serious public health threat
+- 10 days: death or serious deterioration
+- 30 days: other events
+> A Field Safety Corrective Action is a recall or a modification of devices, and it is communicated through a Field Safety Notice. Regulators also share important safety reports with each other. This exchange is called NCAR.
+- Field Safety Corrective Action: FSCA, recall or modification of devices
+- Field Safety Notice: tells users about the FSCA
+- NCAR: regulators share important safety reports with each other
+> Study Group 3 covers the quality system, based on ISO 13485. Some results cannot be fully verified by later testing, such as sterilisation, welding and moulding. These processes are validated, through IQ, OQ and PQ. Risk management runs throughout the life cycle, together with CAPA.
+# SG3: Quality Management System
+- Process validation: when later testing cannot fully verify the result (sterilisation, welding, moulding); done through IQ, OQ and PQ
+- Risk management: throughout the life cycle (ISO 14971), with CAPA
+> Study Group 4 made one harmonised, process-based way to audit a manufacturer's quality system. The audit can be initial, surveillance, or special and unannounced. The results can be shared between regulators, and this led to MDSAP, the Medical Device Single Audit Program.
+# SG4: Auditing
+- Audit types: initial, surveillance, special or unannounced
+- MDSAP: Medical Device Single Audit Program; audit results shared between regulators
+> Study Group 5 covers clinical evidence. A clinical evaluation is the assessment of clinical data from literature, clinical experience and clinical investigations. And post-market clinical follow-up continues after sale, especially for implants.
+# SG5: Clinical evidence
+- Clinical evaluation: assessment of clinical data from literature, clinical experience and clinical investigations
+- Post-market clinical follow-up: especially for implants

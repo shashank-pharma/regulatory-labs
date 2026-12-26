@@ -1,0 +1,48 @@
+{
+ "subjects": [
+  {
+   "id": "mra101t",
+   "code": "MRA 101T",
+   "name": "Good Regulatory Practice",
+   "short": "GRP",
+   "semester": 1,
+   "checked": "2026-12-24",
+   "tasks": 17,
+   "path": "content/sem1/mra101t",
+   "chapters": 79,
+   "minutes": 155,
+   "units": [
+    {
+     "u": 1,
+     "title": "cGMP, GAMP 5 and medical devices",
+     "chapters": 12,
+     "minutes": 25
+    },
+    {
+     "u": 2,
+     "title": "Good Laboratory Practice",
+     "chapters": 13,
+     "minutes": 32
+    },
+    {
+     "u": 3,
+     "title": "GALP and Part 11",
+     "chapters": 11,
+     "minutes": 15
+    },
+    {
+     "u": 4,
+     "title": "Good Distribution Practice",
+     "chapters": 23,
+     "minutes": 46
+    },
+    {
+     "u": 5,
+     "title": "Quality systems and validation",
+     "chapters": 20,
+     "minutes": 37
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+work/tts/cache/
+work/tts/*.onnx
+work/tts/*.bin
+work/tts/tmp.wav
+work/asr/
+__pycache__/
+.DS_Store

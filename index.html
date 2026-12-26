@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Regulatory Labs: 3D films for Regulatory Affairs</title>
+<meta name="description" content="Interactive 3D films for M.Pharm Regulatory Affairs, with voice, captions, key points and hands-on tasks.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#D0FFCE">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<meta name="apple-mobile-web-app-title" content="Reg Labs">
+<link rel="preload" href="player/fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="player/css/tokens.css">
+<link rel="stylesheet" href="player/css/app.css">
+<link rel="stylesheet" href="player/css/pages.css">
+<script>if (/^#(?!(subjects|get|about)?$)/.test(location.hash)) document.documentElement.className = "later"; // a link to a subject or a film: do not show the home page first
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); globalThis.askInstall = e; }); // it can come before the modules are there; install.js uses it</script>
+<script type="importmap">{"imports":{"three":"./player/js/vendor/three.module.min.js","player/":"./player/js/"}}</script>
+</head>
+<body>
+<div id="site">
+  <a class="skip" id="skip" href="#subjects">Skip to subjects</a>
+  <header class="head">
+    <a class="logo" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M5.6 15.4 18.4 8.6"/></svg>Regulatory Labs</a>
+    <nav class="wide" aria-label="Main"><a href="#subjects">Subjects</a><a href="#get">Get the app</a><a href="#about">About</a></nav>
+    <button type="button" class="menu-b" id="menu-b" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>Menu</button>
+  </header>
+  <dialog class="menu" id="menu" aria-label="Menu">
+    <button type="button" class="menu-b" id="menu-x"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>Close menu</button>
+    <nav aria-label="Main"><a href="#subjects">Subjects</a><a href="#get">Get the app</a><a href="#about">About</a></nav>
+  </dialog>
+  <p class="note" id="note" role="status"><span class="wait">Opening the films</span></p>
+
+  <section class="off" id="newer" aria-label="New version" role="status" hidden></section>
+
+  <main id="home">
+    <section class="hero">
+      <a class="resume" id="resume" hidden><span><b></b><small></small></span><em class="btn"></em></a>
+      <h1 tabindex="-1">Regulatory Affairs you can walk through</h1>
+      <p class="lead">3D films for Regulatory Affairs. <span class="nob">Stop, tap, turn, understand.</span></p>
+      <p class="acts"><a class="btn" id="start" href="#mra101t/unit1-1">Start MRA 101T</a><a class="btn ink" id="all" href="#mra101t">See all units</a></p>
+      <div class="tablets first" id="tablets">
+        <div id="stage"><canvas id="c" aria-label="3D scene"></canvas><div id="tags" aria-hidden="true"></div></div>
+      </div>
+    </section>
+
+    <section class="paper" id="subjects">
+      <svg class="powder" viewBox="0 0 1440 72" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 72V48a205 205 0 0 1 210-8 170 170 0 0 1 176 6 290 290 0 0 1 262-8 115 115 0 0 1 128 8 245 245 0 0 1 236-6 140 140 0 0 1 152 6 320 320 0 0 1 276-4V72Z"/></svg>
+      <h2 tabindex="-1">Subjects</h2>
+      <div class="subs" id="subs"></div>
+    </section>
+
+    <section id="do">
+      <svg class="powder" viewBox="0 0 1440 72" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 72V42a320 320 0 0 1 276 4 140 140 0 0 1 152-6 245 245 0 0 1 236 6 115 115 0 0 1 128-8 290 290 0 0 1 262 8 170 170 0 0 1 176-6 205 205 0 0 1 210 8V72Z"/></svg>
+      <h2>What you can do in a film</h2>
+      <ul class="do">
+        <li class="d1"><h3>Watch a short film</h3><img src="content/sem1/mra101t/stills/watch.webp" alt="" width="880" height="660" loading="lazy"><p>Most chapters take one to three minutes. Captions and key points appear as you listen.</p><a href="#mra101t/unit1-1">Play Unit 1, chapter 1</a></li>
+        <li class="d2"><h3>Tap an object and turn it</h3><img src="content/sem1/mra101t/stills/turn.webp" alt="" width="880" height="660" loading="lazy"><p>Stop the film, then tap an object to read what it is. Drag it to see the other side.</p><a href="#mra101t/unit2-5">Play Unit 2, chapter 5</a></li>
+        <li class="d4"><h3>Try a task</h3><img src="content/sem1/mra101t/stills/task.webp" alt="" width="880" height="660" loading="lazy"><p>Some chapters end with a task. In this one, you inspect a warehouse and find 6 problems.</p><a href="#mra101t/unit4-8">Play Unit 4, chapter 8</a></li>
+        <li class="d5"><h3>Show it in class</h3><img src="content/sem1/mra101t/stills/teach.webp" alt="" width="880" height="660" loading="lazy"><p>Turn on “Stop at each point”. The film then waits after every point, until you press Next or a key on a presenter remote.</p></li>
+      </ul>
+    </section>
+
+    <section id="get">
+      <h2 tabindex="-1">Get the app</h2>
+      <p class="lead">Open Regulatory Labs from its own icon, in its own window. It is free, and you need no app store.</p>
+      <div class="get" id="get-box"></div>
+    </section>
+
+    <section class="inside" aria-labelledby="in-h">
+      <h2 id="in-h"></h2>
+      <p class="lead">Free. No login.</p>
+      <div class="inset"><dl id="nums"></dl></div>
+    </section>
+
+  </main>
+
+  <main id="subject" hidden>
+    <nav class="crumb" aria-label="Breadcrumb"><a href="#">Home</a><span aria-current="page"></span></nav>
+    <div class="s-head"><div><h1 tabindex="-1"></h1><p class="meta"></p></div><p class="acts"><a class="btn" id="s-go"></a></p></div>
+    <section class="off" id="offline" aria-label="Save for offline" hidden></section><p class="sr" id="off-say" role="status"></p>
+    <h2 class="sr" id="units-h" tabindex="-1">Units</h2>
+    <ol class="units"></ol>
+    <section class="videos" id="extra" data-unit="" hidden></section>
+    <p id="v-note" hidden>Faculty videos could not load just now. All the films work as usual.</p>
+  </main>
+
+  <footer class="site-foot on-dark">
+    <svg class="powder" viewBox="0 0 1440 72" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 72V48a205 205 0 0 1 210-8 170 170 0 0 1 176 6 290 290 0 0 1 262-8 115 115 0 0 1 128 8 245 245 0 0 1 236-6 140 140 0 0 1 152 6 320 320 0 0 1 276-4V72Z"/></svg>
+    <div class="cols">
+      <section id="about"><h2 tabindex="-1">About these films</h2><p id="checked"></p><p>Technical numbers, such as water limits and how long to keep records, and some older dates are not yet checked against the official text. For an exam or for work, follow the official document.</p>
+        <h3>Licence and credits</h3>
+        <p>Made by Shashank Limje. Faculty lecture notes were used with permission. The voice is made by a computer, with the model Kokoro-82M (Apache 2.0).</p>
+        <p>The films, text, voice and 3D scenes are under CC BY-SA 4.0: you may share and change them if you name the author, link to the licence, say what you changed and keep the same licence. The code is under the MIT licence.</p>
+      </section>
+      <nav aria-label="Footer"><a href="#subjects">See subjects</a><a href="LICENSE-CONTENT.txt">Read the content licence</a><a href="https://creativecommons.org/licenses/by-sa/4.0/">Read about CC BY-SA 4.0</a><a href="LICENSE.txt">Read the code licence</a><a href="player/js/vendor/three-LICENSE.txt">Read the three.js licence</a><a href="player/fonts/anek-LICENSE.txt">Read the Anek font licence</a><a href="https://huggingface.co/hexgrad/Kokoro-82M">See the voice model</a></nav>
+    </div>
+  </footer>
+</div>
+
+<section id="film" hidden aria-label="Film">
+  <header class="top">
+    <a class="back" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg><span>See all units</span></a>
+    <div class="ttl"><p id="f-unit"></p><h2 id="f-title"></h2></div>
+  </header>
+  <div class="slot" id="slot-film"></div>
+  <div class="say" id="say"></div>
+  <aside class="board" aria-label="Notes for this chapter">
+    <div class="tabs" role="tablist" aria-label="Notes">
+      <button type="button" role="tab" id="tab-points" aria-controls="points" aria-selected="true">Key points</button>
+      <button type="button" role="tab" id="tab-chaps" aria-controls="chaps" aria-selected="false">Chapters</button>
+    </div>
+    <div class="pane" id="points" role="tabpanel" aria-labelledby="tab-points" tabindex="0"></div>
+    <div class="pane" id="chaps" role="tabpanel" aria-labelledby="tab-chaps" hidden></div>
+    <div class="pane" id="game" hidden></div>
+  </aside>
+  <div class="bar">
+    <div class="strip" id="strip" role="group" aria-label="Chapters of this film"></div>
+    <div class="ctl">
+      <button type="button" class="ib" id="b-prev" aria-label="Go back one point" data-key="Page Up or left arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6v12l-8.5-6z" class="f"/><path d="M6.5 6v12"/></svg><span>Back</span></button>
+      <button type="button" class="pp" id="b-play" aria-label="Play" data-key="Space"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f i-play" d="M8 4.8v14.4L19.5 12z"/><path class="f i-pause" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
+      <button type="button" class="ib" id="b-next" aria-label="Go to the next point" data-key="Page Down or right arrow"><span>Next</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v12l8.5-6z" class="f"/><path d="M17.5 6v12"/></svg></button>
+      <p class="time" id="time"></p>
+      <span class="gap"></span>
+      <button type="button" class="tb stops" id="b-stops" aria-pressed="false" data-key=""><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path class="t" d="m8 12.2 2.8 2.8L16 9.4"/></svg><span>Stop at each point</span></button>
+      <label class="spd"><span>Speed</span> <select id="b-rate"><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="1.75">1.75×</option><option value="2">2×</option></select></label>
+      <button type="button" class="tb" id="b-voice" aria-pressed="true" data-key="V">Voice</button>
+      <button type="button" class="tb" id="b-cc" aria-pressed="true" data-key="C">Captions</button>
+      <button type="button" class="tb" id="b-notes" aria-pressed="true" data-key="N">Notes</button>
+      <button type="button" class="ib" id="b-full" aria-label="Fill the screen" data-key="F" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 9V4.5H9M15 4.5h4.5V9M19.5 15v4.5H15M9 19.5H4.5V15"/></svg></button>
+    </div>
+  </div>
+</section>
+<noscript><p class="nojs">These films need JavaScript to run.</p></noscript>
+<script type="module" src="player/js/player.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "id": "mra101t",
+  "code": "MRA 101T",
+  "name": "Good Regulatory Practice",
+  "short": "GRP",
+  "semester": 1,
+  "checked": "2026-12-24",
+  "tasks": 17,
+  "hero": [1, 2, 4],
+  "stills": [["watch", "u1-01", 9], ["turn", "u2-05", 60], ["task", "u4-08", "task"], ["teach", "u5-10", 60]],
+  "units": [
+    {"u": 1, "title": "cGMP, GAMP 5 and medical devices", "field": "var(--u1)", "tint": "var(--u1-tint)", "base": "#d6eefb"},
+    {"u": 2, "title": "Good Laboratory Practice", "field": "var(--u2)", "tint": "var(--u2-tint)", "base": "#e9e3ff"},
+    {"u": 3, "title": "GALP and Part 11", "field": "var(--u3)", "tint": "var(--u3-tint)", "base": "#3b448f", "on": "var(--paper)", "dark": true},
+    {"u": 4, "title": "Good Distribution Practice", "field": "var(--u4)", "tint": "var(--u4-tint)", "base": "#ffe3d6"},
+    {"u": 5, "title": "Quality systems and validation", "field": "var(--u5)", "tint": "var(--u5-tint)", "base": "#d3f3ed"}
+  ]
+}

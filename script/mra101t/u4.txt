@@ -1,0 +1,633 @@
+@u4-01 Why the road needs rules | 1. Introduction to GDP
+> A medicine leaves the factory in perfect condition. But its journey has only started. Two passengers travel with us: a carton of Metformin 500 milligrams, kept at room temperature, and a vial of insulin, kept cold at 2 to 8 degrees. They are only here to help you picture things.
+- Two examples: a Metformin 500 mg carton (room temperature) and an insulin vial (2 to 8°C, cold chain)
+> Good Distribution Practice, GDP, is the set of rules that keeps a medicine safe, genuine and unspoiled after it leaves the factory, until it reaches the patient.
+- GDP: the set of rules that keeps a medicine safe, genuine and unspoiled after it leaves the factory, until it reaches the patient
+> Inside the factory, cGMP protects the medicine. Outside, new risks start. Heat, cold or moisture. Mix-ups with other products. Theft and diversion, which means stock sold through illegal routes. Counterfeits, which are fakes. And stock that cannot be traced during a recall.
+- Heat, cold or moisture: during storage and transport
+- Mix-ups: with other products
+- Theft and diversion: stock sold through illegal routes
+- Counterfeits: fakes entering the chain
+- Lost track: stock that cannot be traced during a recall
+> GDP protects four things: quality, identity, security and traceability.
+- GDP protects: quality, identity, security and traceability
+> Meet the people of the US supply chain. The manufacturer makes and releases the drug. The wholesaler buys and sells it to pharmacies and hospitals, not to patients. The 3PL, a third-party logistics provider, stores or ships it for someone else, but never owns it.
+- Manufacturer: makes and releases the drug
+- Wholesaler: buys and sells the drug to pharmacies and hospitals, not to patients
+- 3PL: third-party logistics provider; stores or ships the drug but never owns it
+> The repackager puts the drug into a different pack. And the dispenser is the pharmacy or hospital that gives it to the patient.
+- Repackager: puts the drug into a different pack
+- Dispenser: the pharmacy or hospital that gives the drug to the patient
+> One key fact. FDA has no single regulation called GDP. The US builds it from several laws and rules. The idea stays simple: GMP makes a good medicine, and GDP makes sure the patient receives it in that same condition.
+- Key fact: FDA has no single regulation called "GDP"; the US builds it from several laws and rules
+- Why it matters: GMP makes a good medicine; GDP makes sure the patient receives it in that same condition
+
+@u4-02 Five rulebooks around the world | 2. Legal GDP requirements worldwide
+> Every region has its own rulebook. In the USA, GDP comes from the drug law, cGMP, the wholesaler licensing rules, and DSCSA of 2013. All of this is binding law. Wholesaler records are kept 3 years, and DSCSA records 6 years.
+|! Region | Main GDP document | Status | Remember
+| USA | Drug law + cGMP + wholesaler licensing rules + DSCSA (2013) | Binding law | Wholesaler records 3 years; DSCSA records 6 years
+> In the EU, wholesalers must comply with the Guidelines on Good Distribution Practice, of 2013. They have 10 chapters and a Responsible Person, and records are kept 5 years.
+|! Region | Main GDP document | Status | Remember
+| EU | Guidelines on GDP, 2013/C 343/01 | Wholesalers must comply under a directive | 10 chapters; Responsible Person; records 5 years
+- USA: binding law
+- EU: guidelines of 2013; wholesalers must comply
+> The World Health Organization has a guide from 2020, with 21 sections, where storage and distribution are together. It is guidance that countries adopt. PIC/S has a guide from 2014, for member inspectorates, with 9 chapters adapted from the EU text.
+|! Region | Main GDP document | Status | Remember
+| WHO | Good storage and distribution practices (2020) | Guidance; countries adopt it | 21 sections; storage and distribution together
+| PIC/S | Guide to GDP for Medicinal Products (2014) | Guidance for member inspectorates | 9 chapters, adapted from the EU text
+- WHO: guidance of 2020; countries adopt it
+- PIC/S: guidance of 2014 for member inspectorates
+> In India, the Drugs and Cosmetics Act of 1940 and the Drugs Rules of 1945 are binding. The CDSCO GDP guidelines are not binding yet. A draft rule of November 2026 would make GDP a licence condition.
+|! Region | Main GDP document | Status | Remember
+| India | Drugs and Cosmetics Act 1940, Drugs Rules 1945; CDSCO GDP guidelines | Act and Rules binding; guidelines not yet | Draft rule of November 2026 would make GDP a licence condition
+- India: Act and Rules are binding; CDSCO GDP guidelines not yet
+> The 10 EU chapters are quality management; personnel; premises and equipment; documentation; operations; complaints, returns, falsified products and recalls; outsourced activities; self-inspections; transportation; and brokers. An exporter must satisfy the receiving country, so an Indian exporter follows the strictest combination of these documents.
+- EU, 10 chapters: quality management; personnel; premises and equipment; documentation; operations; complaints, returns, suspected falsified products and recalls; outsourced activities; self-inspections; transportation; brokers
+- Exporters: must satisfy the rules of the receiving country, so an Indian exporter follows the strictest combination
+
+@u4-03 The four US layers | 2. United States: four layers
+> US law protects our carton in four layers. Layer one is the drug law. A drug held in conditions that could spoil it is legally adulterated: unfit because of its quality, or the way it was made or held. So poor storage is a violation of law. Misbranded is different: it means the label is false, misleading or incomplete.
+- Layer 1: the drug law (FD&C Act)
+- Adulterated: unfit because of its quality or the way it was made or held; poor storage alone is a violation of law
+- Misbranded: the label is false, misleading or incomplete
+> Layer two is cGMP. It controls the manufacturer's own warehouse and dispatch.
+- Layer 2: cGMP; the manufacturer's own warehouse and dispatch
+> Layer three is the wholesaler rules. One gives minimum standards for State licensing of wholesalers. It is the closest thing to a GDP rulebook in US law. The other controls samples, resale and re-import, mainly to stop diversion.
+- Layer 3: wholesaler rules
+- State licensing rule: minimum standards for wholesalers; the closest thing to a GDP rulebook in US law
+- Samples and resale rule: controls samples, resale and re-import, mainly to stop diversion
+> Layer four is DSCSA, the Drug Supply Chain Security Act of 2013. Trade only with authorised trading partners. Put a product identifier on each pack: the NDC, which is the product code, the serial number, the lot number and the expiry date, in a 2D barcode.
+- Layer 4: DSCSA, Drug Supply Chain Security Act, 2013
+- Authorised trading partners: trade only with them
+- Product identifier: NDC (product code), serial number, lot number and expiry date in a 2D barcode
+> With every change of ownership, the Transaction Information and the Transaction Statement go along, TI and TS. Suspect products are verified, and illegitimate ones are notified.
+- TI and TS: Transaction Information and Transaction Statement with every change of ownership
+- Verify and notify: verify suspect products, notify illegitimate ones
+> Two updates. New national licensing standards were proposed in February 2022, and they are still not final. DSCSA now applies to manufacturers, wholesalers and larger pharmacies. Small pharmacies, with 25 or fewer full-time pharmacists and technicians, have time until 27 November 2027.
+- Update 1: new national licensing standards, proposed February 2022, still not final
+- Update 2: small pharmacies (25 or fewer full-time pharmacists and technicians) have time until 27 November 2027
+
+@u4-04 Inside the US rules, and the penalties | 2. Structure of the US rules; if rules are broken
+> Open the wholesaler rule. Who needs the licence? Anyone who supplies prescription drugs between States to someone other than the patient: manufacturers, repackers, brokers, warehouses, and pharmacies that do wholesale.
+# Wholesaler licensing rule
+- Who needs it: anyone who supplies prescription drugs between States to someone other than the patient (manufacturers, repackers, brokers, warehouses, pharmacies that do wholesale)
+- Parts: scope; purpose; definitions; licensing requirement; information needed; minimum qualifications; personnel; violations and penalties; storage, handling and records
+- Main GDP section, ten points: facilities, security, storage, examination of materials, returned/damaged/outdated drugs, recordkeeping, written procedures, responsible persons, compliance with law, salvaging and reprocessing
+> Some things are not wholesale: dispensing on a prescription, an emergency transfer between pharmacies, a transfer within the same company, a representative's samples, and blood for transfusion.
+- Not wholesale: dispensing on a prescription, emergency transfer between pharmacies, transfer within the same company, representative's samples, blood for transfusion
+> The licence asks for the company name and all trade names, address and phone, all storage sites with contact persons, the type of ownership, and the names of owners.
+- Licence information: company name and all trade names, address and phone, all storage sites with contact persons, type of ownership, names of owners
+> The samples and resale rule has seven subparts. Only the manufacturer may re-import, except when FDA allows it for emergency medical care.
+|! Samples rule | Title | Use in GDP
+| A | General Provisions | Scope, purpose, definitions
+| B | Reimportation | Only the manufacturer may re-import, except when FDA allows it for emergency medical care
+| C | Sales Restrictions | Limits resale by hospitals and charities; explains returns
+> Resale by hospitals and charities is limited. Samples need a written request, a signed receipt, a yearly stock count and loss reporting, and they can never be sold.
+|! Samples rule | Title | Use in GDP
+| D | Samples | Written request, signed receipt, yearly stock count, loss reporting; can never be sold
+| E | Wholesale Distribution | Statement showing every earlier sale (pedigree); now largely overtaken by DSCSA
+| F | Forms, Reports, Records | Records kept 3 years
+| G | Rewards | Reward for reporting illegal sample sales
+> From the GMP rule, keep one memory line. H moves it. I proves it stays good. J records it. And K handles it when it comes back.
+- Memory line: H moves it, I proves it stays good, J records it, K handles it when it comes back
+- Also used: B, C, D (trained staff, clean separate areas, calibrated equipment) and G (correct label and expiry date)
+> And if the rules are broken? An inspection problem leads to a Form 483. Then a warning letter. Then a seizure, where goods are taken, or an injunction, a court order to stop. The State can also suspend or cancel the wholesaler's licence. Fines or imprisonment are possible. Imported products can be refused entry, or placed on an import alert.
+# If US rules are broken
+- Form 483: after an inspection problem
+- Warning letter: the next step
+- Seizure or injunction: goods taken, or a court order to stop
+- State action: suspend or cancel the licence; fines or imprisonment are possible
+- Imports: refused entry or placed on an Import Alert
+
+@u4-05 Ten principles | 3. Principles of GDP
+> All of GDP comes from ten principles. One: quality maintained. Store and move the drug as its label says. Two: authorised partners only. Buy from licensed sources, and sell to licensed customers. This is the main barrier against fakes.
+- Quality maintained: store and move the drug as its label says
+- Authorised partners only: buy from licensed sources, sell to licensed customers; the main barrier against fakes
+> Three: traceability. Every lot can be traced forward, to who received it, and backward, to where it came from. Four: segregation. Damaged, expired, returned, recalled or suspect stock is kept separate. Five: security. Protection against theft, unauthorised entry and diversion.
+- Traceability: every lot traced forward (who received it) and backward (where it came from)
+- Segregation: damaged, expired, returned, recalled or suspect stock kept separate
+- Security: protection against theft, unauthorised entry and diversion
+> Six: written procedures. Every activity follows an SOP and is recorded. Seven: qualified people. Trained staff, with a named person in charge. Eight: stock rotation. FEFO, first expiry, first out, or FIFO, first in, first out.
+- Written procedures: every activity follows an SOP and is recorded
+- Qualified people: trained staff, with a named person in charge
+- Stock rotation: FEFO (first expiry, first out) or FIFO (first in, first out)
+> Nine: risk-based control. More control where the risk is higher, such as cold chain products. Ten: investigate and report. Complaints, suspect and illegitimate products are investigated and reported.
+- Risk-based control: more control where the risk is higher, such as cold chain products
+- Investigate and report: complaints, suspect and illegitimate products
+> Everything after this is only a practical way of applying these principles, so inspectors judge a site against them.
+- Why it matters: later topics only apply these principles, so inspectors judge a site against them
+
+@u4-06 The people | 4. Personnel
+> Many distribution failures start with human error, so inspectors ask for training records early. Each person has the education, training and experience for the job. Training covers the job and cGMP, and it is repeated regularly.
+- Qualified people: education, training and experience for the job; training covers the job and cGMP, repeated regularly
+- Why it matters: many distribution failures start with human error, so inspectors ask for training records early
+> People wear protective clothing suited to the job. A sick person who could contaminate the product is kept away. Only authorised people enter restricted areas. Consultants must be qualified, and records show their name, address, qualifications and the service given.
+- Protective clothing: suited to the job
+- Sick person: kept away if they could contaminate the product
+- Authorised people: only they enter restricted areas
+- Consultants: qualified; records show name, address, qualifications and service given
+> A wholesaler keeps a list of responsible persons, with their duties and a summary of qualifications. Before licensing, the State checks past convictions, experience, false statements and earlier licence suspensions. And staff are trained to spot suspect products: a wrong barcode, a damaged seal, an odd label.
+- Responsible persons list: duties and summary of qualifications
+- State checks: past convictions, experience, false statements, earlier licence suspensions
+- Spot suspect products: wrong barcode, damaged seal, odd label
+> In the EU, the Responsible Person, the RP, answers for GDP at the site. The RP can delegate duties, but not responsibility. The main duties: keep the quality system working, train staff, approve customers and suppliers, manage recalls and complaints, decide on returned or rejected stock, and see that self-inspections are done.
+- Responsible Person: the EU's RP answers for GDP at the site; can delegate duties but not responsibility
+- RP's main duties: keep the quality system working, train staff, approve customers and suppliers, manage recalls and complaints, decide on returned or rejected stock, see that self-inspections are done
+> WHO asks for a designated quality person, preferably independent of operations, and a written training programme. There is no official FDA personnel form. Companies keep job descriptions, a training matrix, and training records with the date, topic, trainer and signature.
+- WHO: designated quality person, preferably independent of operations; written training programme
+- Records: no official FDA form; job descriptions, training matrix, training records (date, topic, trainer, signature)
+
+@u4-07 The paper trail | 5. Documentation
+> If it isn't written, it didn't happen. Records are the proof that the drug stayed good and traceable. The manufacturer's distribution record shows the product name, strength and dosage form, the receiver's name and address, the date and quantity shipped, and the lot number, which makes a recall possible.
+- Basic idea: if it isn't written, it didn't happen; records prove the drug stayed good and traceable
+- Manufacturer's record: product name, strength, dosage form; receiver's name and address; date and quantity shipped; lot or control number
+> The wholesaler's record shows the source of the drug and the place it was shipped from, its identity and quantity, and the dates of receipt and distribution. Records kept at another place, and not available by computer, must be produced within 2 working days. DSCSA adds the TI and TS, and records of suspect product investigations.
+- Wholesaler's record: seller's name and address, place shipped from, identity and quantity, dates of receipt and distribution
+- 2 working days: to produce records stored elsewhere and not available by computer
+- DSCSA records: TI and TS for every change of ownership; suspect product investigations
+> Written procedures are needed for receipt, security, storage, inventory, distribution, theft or loss, correcting stock errors, recalls, emergencies such as fire, flood and strikes, and outdated stock.
+- Written procedures for: receipt, security, storage, inventory, distribution, theft or loss, correcting stock errors, recalls, emergencies (fire, flood, strikes), outdated stock
+> Every complaint is recorded, reviewed by the quality unit and investigated. The file shows the product, strength, lot, the complainant's name, the nature of the complaint and the reply. If no investigation is done, the reason is written. And keep good habits: write at the time of the work, clearly and in full; sign and date; never hide the old entry.
+- Complaint file: product, strength, lot, complainant's name, nature of the complaint, reply; if no investigation is done, the reason
+- Good habits: write at the time of the work, clearly and in full; sign and date; never hide the old entry
+> How long are records kept? Look at the height of each stack. A US manufacturer keeps distribution records for 1 year after the batch expires. A wholesaler keeps receipt and distribution records for 3 years, and disposal papers of outdated drugs for 2 years.
+|! Record | Minimum period
+| US manufacturer: distribution records | 1 year after the batch expires
+| US manufacturer: complaint records | 1 year after expiry, or 1 year after receiving the complaint, whichever is longer
+| US wholesaler: receipt and distribution records | 3 years after the record is created
+| US wholesaler: disposal papers of outdated drugs | 2 years after disposal
+> DSCSA records are the tallest: 6 years. DEA records of controlled drugs, 2 years. EU and PIC/S documents, 5 years. And in India, wholesale purchase and sale records, 3 years.
+|! Record | Minimum period
+| US DSCSA: transaction and investigation records | 6 years
+| US DEA: controlled drug records, including Form 222 | 2 years
+| EU and PIC/S: GDP documents | 5 years
+| India: wholesale purchase and sale records | 3 years
+- Tallest stack: DSCSA, 6 years
+> Now follow the paper with our carton. Receive the Metformin, and check it against the purchase order and the TI and TS. Record the lot, quantity and date. Record the storage temperature regularly. Ship it, make the distribution record, and pass the TI and TS forward. A recall? Pull the lot's records, and contact every receiver.
+* Receive, check against purchase order and TI/TS → record lot, quantity, date → record storage temperature → ship, distribution record, pass TI/TS forward → recall? pull the lot's records, contact every receiver
+
+@u4-08 Inside a GDP warehouse | 6. Premises and equipment: areas, security, receiving
+> Walk into a GDP warehouse. It has a suitable size and layout, it is easy to clean, and it has separate areas to prevent mix-ups. Lighting, ventilation, temperature, humidity and space are right. It is clean, orderly and pest-free, with written cleaning and pest-control procedures.
+- Design: suitable size and layout, easy to clean, separate areas to prevent mix-ups
+- Conditions: proper lighting, ventilation, temperature, humidity and space
+- Sanitation: clean, orderly, pest-free; written cleaning and pest-control procedures
+> There are seven areas. The receiving bay: check and clean incoming containers, protected from weather. Quarantine: hold goods until a decision is taken. Outdated, damaged, misbranded, adulterated or opened drugs wait here. Approved stock: saleable goods, under label conditions.
+- Receiving bay: check and clean incoming containers, protected from weather
+- Quarantine: hold goods until a decision is taken; for outdated, damaged, deteriorated, misbranded, adulterated or opened drugs
+- Approved stock: saleable goods under label conditions
+> Rejected, returned and recalled goods: separate and secure, so nothing is shipped by mistake. Cold storage: refrigerated or frozen products, with an alarm. The high-security area: narcotics and other high-risk products. And the dispatch bay: final check and loading, separate from receiving.
+- Rejected, returned and recalled: separate and secure, so nothing is shipped by mistake
+- Cold storage: refrigerated or frozen products, with alarm
+- High-security area: narcotics and other high-risk products
+- Dispatch bay: final check and loading, separate from receiving
+> Security. The building is protected from unauthorised entry, with a well-lit outside area and an after-hours alarm. Entry to storage areas is limited to authorised persons. And computer records are protected from tampering.
+- Security: no unauthorised entry, well-lit outside area, after-hours alarm; entry limited to authorised persons; computer records protected from tampering
+> Goods arrive. Check the container for damage or contamination. Match it with the order: product, quantity, lot, expiry, TI and TS. If it is correct, store it as the label says. If it is doubtful, quarantine it. Count the stock regularly, and investigate any difference. Remove expired and near-expiry stock.
+* Goods arrive → check container → match with order (product, quantity, lot, expiry, TI/TS) → correct: store as per label; doubtful: quarantine → regular stock count, investigate differences → remove expired and near-expiry stock
+> Equipment is suitable for its use, easy to clean, and must not contaminate the product. Cleaning and maintenance have written procedures and records. Computers are access-controlled, with data backed up. And before goods leave, their identity is checked, and any damage.
+- Equipment: suitable, easy to clean, must not contaminate the product; written procedures and records for cleaning and maintenance
+- Computers: access-controlled, data backed up
+- Examination: incoming containers checked for damage or contamination; outgoing goods for identity and damage
+
+@u4-09 How cold is cold? | 6. Premises and equipment: temperatures
+> Three simple rules for storage. If the label gives a storage condition, follow the label. If the label gives none, keep the product at controlled room temperature. And if the quality unit has not released the stock, keep it in quarantine.
+- Label gives a condition: follow the label
+- Label gives none: keep at controlled room temperature
+- Not yet released: keep in quarantine
+> The words have numbers. Controlled room temperature is 20 to 25 degrees in USP, and 15 to 25 in WHO. Cool is 8 to 15 degrees in both. Refrigerator is 2 to 8 in USP. WHO writes 5 plus or minus 3, which is the same range.
+|! Term | USP | WHO
+| Controlled room temperature | 20 to 25°C | 15 to 25°C
+| Cool | 8 to 15°C | 8 to 15°C
+| Refrigerator | 2 to 8°C | 5 ± 3°C
+| Freezer | −25 to −10°C | −20 ± 5°C
+| Deep freezer | Follow the label | −70 ± 10°C
+> Freezer is minus 25 to minus 10 in USP, and minus 20 plus or minus 5 in WHO. For a deep freezer, USP says follow the label, and WHO says minus 70 plus or minus 10.
+- Freezer: −25 to −10°C (USP), −20 ± 5°C (WHO)
+- Deep freezer: follow the label (USP), −70 ± 10°C (WHO)
+> Temperature and humidity recorders prove proper storage. They are calibrated, which means checked against a standard. And before the store is used, it is mapped: many points are measured, to find the hottest and the coldest spots.
+- Recorders: temperature and humidity; calibrated (checked against a standard)
+- Temperature mapping: measuring many points to find the hottest and coldest spots before use
+> Remember the law behind this. Poor storage can make a drug legally adulterated, even if testing finds no fault.
+- Why it matters: poor storage can make a drug legally adulterated even if testing finds no fault
+
+@u4-10 Delivering the right medicine | 7. Deliveries to customers
+> Delivery means getting the right medicine to the right authorised customer, in good condition, with records that prove it. Six checks come first. Is the customer authorised? Confirm the licence before supply. Is there a delivery order? Goods leave only after an order is received. Is it the right product, strength, lot and quantity?
+- Delivery: the right medicine to the right authorised customer, in good condition, with records that prove it
+- Customer: authorised? Confirm the licence before supply
+- Delivery order: goods leave only after an order is received
+- Right goods: product, strength, lot and quantity
+> Is the pack undamaged and in date? Is it the oldest approved stock? An exception is allowed only if it is temporary and appropriate. And is the outer container protective, and clearly labelled?
+- Pack: undamaged and in date
+- Oldest approved stock: exceptions only if temporary and appropriate
+- Outer container: protective and clearly labelled
+> If a transporter does the work, there is a written contract that states who is responsible for what. The contractor is checked before the contract, and audited later. Passing the work to another party needs approval. And the company that gives the work stays responsible for GDP.
+- Written contract: states who is responsible for what
+- Contractor: checked before the contract, audited later; passing work on needs approval
+- Stays responsible: the company that gives the work
+> On the road, vehicles are clean, suitable and secure, and label conditions are kept throughout the journey. Any deviation, such as a temperature failure, damage or theft, is reported to the supplier and the receiver, and investigated.
+- Vehicle: clean, suitable and secure; label conditions kept throughout the journey
+- Deviation: temperature failure, damage, theft; reported to supplier and receiver, and investigated
+> Now the whole flow. The order is received, and the customer's licence is checked. The oldest approved stock is picked, and the product, lot and quantity are checked. It is packed and labelled, with a temperature monitor if needed. The dispatch record is made, with TI and TS. It travels under label conditions. The receiver checks the goods, and the records are filed.
+* Order, licence checked → pick oldest approved stock → pack, label, temperature monitor → dispatch record + TI and TS → transport under label conditions → receiver checks → records filed for recall or complaint
+> That dispatch record is the starting point of every recall. Without it, a company cannot find who received a bad batch.
+- Dispatch record: the starting point of every recall
+
+@u4-11 The cold chain | 7. Deliveries: cold chain products
+> Now the insulin vial. Cold chain means the product stays in its cold range at every step. One break can damage it, and the damage is often invisible. Heat slowly reduces strength. Freezing can permanently ruin insulin and many vaccines. And putting it back in the fridge does not repair the damage.
+- Cold chain: the product stays in its cold range at every step; one break can damage it, often invisibly
+- Heat: slowly reduces strength
+- Freezing: can permanently ruin insulin and many vaccines; the fridge does not repair it
+> For products kept at 2 to 8 degrees, USP allows short excursions between 0 and 15 degrees, only if the mean kinetic temperature is not above 8. The product label comes first. There is no separate FDA rule for all cold chain delivery. The base rule is: follow the label, and record the temperature.
+- USP allowance (2 to 8°C products): short excursions between 0 and 15°C, only if MKT is not above 8°C; the label comes first
+- Base rule: follow the label and record the temperature; no separate CFR part covers all cold chain delivery
+> Some biological products have a shipping temperature in the rules. Live measles vaccine, also mumps and rubella: 10 degrees or colder. Live oral polio vaccine: 0 degrees or colder. Yellow fever vaccine: 0 degrees or colder.
+|! Product | During shipping
+| Live measles vaccine (also mumps, rubella) | 10°C or colder
+| Live oral polio vaccine (OPV) | 0°C or colder
+| Yellow fever vaccine | 0°C or colder
+| Liquid red blood cells | 1 to 10°C (storage 1 to 6°C)
+| Frozen red blood cells | −65°C or colder
+| Fresh frozen plasma | −18°C or colder
+| Platelets kept at room temperature | As near to 20 to 24°C as possible
+> Then the blood products. Liquid red blood cells: 1 to 10 degrees in shipping, and 1 to 6 in storage. Frozen red blood cells: minus 65 or colder. Fresh frozen plasma: minus 18 or colder. And platelets kept at room temperature travel as near to 20 to 24 degrees as possible.
+- Blood products: each has its own shipping temperature
+> Oral polio vaccine travels frozen. Do not confuse it with injectable polio vaccine, which is kept at 2 to 8 and never frozen. Measles vaccine is protected from heat and light. Never freeze its diluent, and use the vaccine within 8 hours of mixing. And never freeze liquid red blood cells, because freezing bursts them.
+- OPV: travels frozen; injectable polio vaccine (IPV) is kept at 2 to 8°C and never frozen
+- Measles vaccine: protect from heat and light; never freeze the diluent; use within 8 hours after mixing; M-M-R II in freezer or refrigerator, Priorix only in the refrigerator
+- Liquid red blood cells: never freeze (cells burst); validated box with wet ice or gel packs, no direct contact with ice; shelf life 21 days (ACD, CPD, CP2D), 35 days (CPDA-1) or 42 days (additive solution)
+> To deliver cold: use a qualified box, tested to hold the temperature for longer than the journey. Prepare the ice or gel packs as instructed, and keep the product from touching them. Add a calibrated data logger. Pre-cool the vehicle. Avoid weekend arrivals, and keep a backup plan.
+- Qualified box: tested to hold the temperature for longer than the journey
+- Ice or gel packs: prepared as instructed; the product must not touch frozen packs or dry ice
+- Data logger: calibrated; pre-cool the vehicle before loading
+- Plan: avoid weekend arrivals; backup plan for delay or breakdown
+> The receiver puts it in the fridge first, and then reads the logger. Within range: accept, and store at once. Too high: quarantine in the cold, and ask the manufacturer. Frozen, but the label says do not freeze: do not use it; quarantine and report. Logger missing or not working: doubtful, until proven good.
+|! Situation on arrival | Action
+| Reading within range | Accept and store at once
+| Reading too high | Quarantine in the cold; ask the manufacturer
+| Frozen, but label says "do not freeze" | Do not use; quarantine and report
+| Logger missing or not working | Treat as doubtful until proven good
+
+@u4-12 Controlled drugs and three DEA forms | 7. Deliveries: controlled drugs
+> Some medicines can be misused. In the US, the Drug Enforcement Administration, the DEA, controls them. They are grouped in Schedules 1 to 5.
+- DEA: Drug Enforcement Administration; controls drugs that can be misused, in Schedules I to V
+> Form 222 is for ordering Schedule 1 and 2 drugs, such as morphine and fentanyl. An electronic order can replace the paper form. Buyer and supplier must both be DEA registered. It is signed by the registrant, or a person with power of attorney.
+# Form 222: ordering
+- Form 222: for ordering Schedule I and II drugs (such as morphine, fentanyl); an electronic order (CSOS) can replace it
+- Signed by: the registrant or a person with power of attorney; buyer and supplier both DEA registered
+> It is valid for 60 days, and part supply is allowed within that time. Delivery goes only to the address on the form. An incomplete, unreadable or altered form cannot be filled or corrected: a new form is needed. A lost form is reported to DEA, and a new one is sent with a signed statement. The supplier keeps the original, and the buyer a copy, for 2 years.
+- Valid for: 60 days; part supply allowed within these 60 days
+- Delivery: only to the address on the form
+- Bad form: incomplete, unreadable or altered cannot be filled or corrected; a new form is needed
+- Lost form: new form with a signed statement about the lost one; loss reported to DEA
+- Kept for: 2 years; supplier keeps the original, buyer a copy
+> Schedule 3 to 5 drugs need no Form 222. An invoice or similar record is used. And the supplier's system must find suspicious orders, of unusual size, unusual pattern or unusual frequency, and report them to DEA.
+- Schedule III to V: no Form 222; an invoice or similar record
+- Suspicious orders: unusual size, pattern or frequency; found by the supplier's system and reported to DEA
+> Form 106 is for theft or significant loss. Written notice goes to DEA within 1 business day of discovery, and the form is completed online within 45 days. If the loss happens during transport, the supplier reports it. Is it significant? Look at the quantity, the drug, who had access, and any repeated pattern.
+# Form 106: theft or loss
+- Form 106: theft or significant loss; written notice within 1 business day, form online within 45 days
+- Lost during transport: the supplier reports losses by its carrier
+- Significant?: look at quantity, drug, who had access, repeated pattern
+> And Form 41 is the record of controlled drugs that were destroyed.
+# Form 41: destruction
+- Form 41: record of controlled drugs that were destroyed
+> Vaccines and blood are not controlled drugs, so these forms do not apply to them. But lorazepam injection needs both cold storage and DEA control. It is Schedule 4: no Form 222, but Form 106 if it is stolen.
+- Vaccines and blood: not controlled drugs; these forms do not apply
+- Lorazepam injection: Schedule IV and cold storage; no Form 222, but Form 106 if stolen
+
+@u4-13 When medicine comes back | 8. Returns
+> A carton comes back. It has been out of your control. It may have been in a hot van, or swapped with a fake. So the rule is: a returned product is doubtful until proven good.
+- Rule: a returned product is doubtful until proven good
+> There are six types. Saleable: wrong or excess supply, with the pack still sealed. Non-saleable: expired, damaged or opened. A complaint: a broken blister, a wrong smell or colour. Recalled: it follows the recall procedure. A suspected fake: the most serious; kept separate and investigated. And from a patient: it should not go back into pharmacy stock.
+- Saleable: wrong or excess supply, pack still sealed
+- Non-saleable: expired, damaged or opened
+- Complaint: broken blister, wrong smell or colour
+- Recalled: handled through the recall procedure
+- Suspected fake: the most serious; kept separate and investigated
+- From a patient: should not go back into pharmacy stock
+> For the manufacturer: identify returned products and hold them. If storage, shipping or pack condition creates doubt, destroy them, unless testing or investigation proves they meet all standards. Reprocessing is allowed only if the final product meets all standards. And if the reason may affect other batches, investigate those too.
+# What the US rules say
+- Manufacturer: identify and hold; destroy if in doubt, unless testing or investigation proves all standards are met; reprocess only if the final product meets all standards; check other batches if they may be affected
+> A wholesaler quarantines doubtful, damaged, expired and opened drugs, until they are destroyed or returned to the supplier. Under DSCSA, a return for resale must match the original sale, and its product identifier is verified. A hospital return needs a credit memo, and written proof of proper storage. And when a Schedule 2 drug is returned, the receiver issues Form 222.
+- Wholesaler: quarantine doubtful, damaged, expired and opened drugs until destroyed or returned to the supplier
+- DSCSA resale: the return matches the original sale, and its product identifier is verified
+- Hospital returns: credit memo (parties, product, lot, quantity, date) and written proof of proper storage
+- Schedule II return: the receiver issues Form 222, because the receiver is now the "buyer"
+> Can it be sold again? Every answer must be yes. Is the pack unopened and undamaged? Is it in date, with enough shelf life left? Are correct storage and transport proved? Is the product identifier verified? Is it free from recall or complaint? Is it approved by the quality unit?
+# Resell only if every answer is yes
+* Pack unopened and undamaged?
+* In date, with enough shelf life left?
+* Correct storage and transport proved?
+* Product identifier verified?
+* Free from recall or complaint?
+* Approved by the quality unit?
+- Cold chain products: temperature proof for the whole time they were away
+- EU and PIC/S: pharmacy returns back to saleable stock only within an acceptable time, for example 10 days, with proof of proper storage
+> The flow. The return request is authorised, with the reason and batch details. The goods arrive, and are checked against the request. They go to quarantine, marked returned, not for sale. The pack, expiry, lot, identifier and storage proof are assessed. The quality unit decides: saleable, supplier, reprocess or destroy. The decision is recorded, and the stock is adjusted.
+* Return request authorised → goods checked against request → quarantine "returned, not for sale" → assess pack, expiry, lot, identifier, storage proof → quality unit decides: saleable / supplier / reprocess / destroy → record decision, adjust stock
+> What about disasters? Drugs exposed to extreme temperature, humidity, smoke, fumes, pressure, age or radiation, after a fire, flood, accident or equipment failure, are not returned to the market. If it is doubtful whether they were exposed, both must be true: laboratory tests show they meet all standards, and inspection of the premises shows the product and packaging were not affected.
+# Salvaging after disasters
+- Exposed drugs: extreme temperature, humidity, smoke, fumes, pressure, age or radiation; not returned to the market
+- If exposure is doubtful: both lab tests meet all standards and inspection of the premises shows product and packaging were not affected
+> The return record shows the product name and strength, the lot, the reason for return, the quantity, the date and the final disposition. There is no official FDA form for ordinary returns. Companies use a return authorisation, a quarantine tag, an assessment record, a destruction certificate and a credit note. Be careful: returns are an easy entry point for fake or damaged stock.
+- Return record: product name and strength, lot, reason for return, quantity, date, final disposition
+- Forms: no official FDA form; return authorisation, quarantine tag, assessment record, destruction certificate, credit note
+- Why it matters: returns are an easy entry point for fake or damaged stock
+
+@u4-14 Checking yourself first | 9. Self-inspection
+> Self-inspection is like a mock exam. The company checks itself, before FDA does. No US drug rule has this title, but it is expected. The quality unit must make sure procedures are followed. A yearly product review is required. And FDA's Quality Systems guidance of 2006 and ICH Q10 list internal audits and management review. The EU and WHO ask for it directly.
+- Self-inspection: the company checks itself (internal audit) before the FDA does
+- Compulsory in the US?: no rule has this title, but expected: quality unit duties, yearly product review, FDA Quality Systems guidance (2006) and ICH Q10; EU and WHO ask for it directly
+> Honesty is protected. In routine drug inspections, FDA normally does not ask to read internal audit reports. It may ask for proof that audits were done. Medical devices are different: since 2 February 2026, under the new device quality rule, FDA can read them.
+- Honesty is protected: FDA normally does not ask to read internal audit reports in routine drug inspections; it may ask for proof they were done
+- Medical devices: since 2 February 2026 (new device quality rule, QMSR), FDA can read internal audit reports
+> Who audits? First-party: the company audits itself. Second-party: the company audits its supplier, transporter or 3PL. Third-party: an outside body, such as a certification body. And when? Routine, which is planned. For-cause, after a complaint, recall or theft. Follow-up, to check that the correction worked. Or a mock inspection.
+- First-party: the company audits itself; this is self-inspection
+- Second-party: the company audits its supplier, transporter or 3PL
+- Third-party: an outside body, such as a certification body
+- When: routine (planned), for-cause (after a complaint, recall or theft), follow-up, mock inspection
+> Auditors are trained and independent. A warehouse manager should not audit his own warehouse. They check personnel and training, premises, temperature control, stock rotation, documents, deliveries, returns, the recall system, DSCSA records, controlled drugs, contractors and earlier CAPA.
+- Auditors: trained and independent; a manager should not audit his own warehouse
+- What is checked: personnel and training; premises; temperature control; stock rotation; documents; deliveries; returns; recall system; DSCSA records; controlled drugs; contractors; earlier CAPA
+> Findings are graded. Critical may harm a patient: heat-damaged insulin was sold. Major is a serious break of a GDP rule: a logger was not calibrated. Minor is a small gap with low risk: one signature is missing. This is common practice, not an FDA rule.
+- Critical: may harm a patient; heat-damaged insulin was sold
+- Major: serious break of a GDP rule; logger not calibrated
+- Minor: small gap, low risk; one signature missing
+> The flow. Make a yearly, risk-based plan. Choose independent auditors, and prepare a checklist. Walk the site, check records, interview staff. Grade the findings, and report to management. Find the root cause, and set a CAPA with an owner and a deadline. Check that it worked, close it, and plan the next year.
+* Yearly risk-based plan → independent auditors, checklist → walk the site, check records, interview staff → grade findings, report to management → root cause, CAPA with owner and deadline → check that it worked, close → next year's plan
+> See CAPA at work. A fridge alarm rang in an empty room. Correction: quarantine the insulin. Corrective action: connect the alarm to a phone. Preventive action: check the alarms of all fridges. Effectiveness check: test the alarm again after one month.
+- Correction: quarantine the insulin
+- Corrective action: connect the alarm to a phone
+- Preventive action: check the alarms of all fridges
+- Effectiveness check: test the alarm again after one month
+> The report shows the date, team, areas checked, findings, grade, actions, responsible person and deadline. And know FDA's own forms. 482 is the notice of inspection. 483 is the inspectional observations, with a reply within 15 business days. And 484 is the receipt for samples.
+- Report: date, team, areas checked, findings, grade, actions, responsible person, deadline
+- Form 482: Notice of Inspection
+- Form 483: Inspectional Observations; reply within 15 business days
+- Form 484: Receipt for Samples
+- Why it matters: the company can find and correct its own faults before patients are affected
+
+@u4-15 Information travels too | 10. Provision of information
+> The right information travels with the medicine, and reaches the right person in time, so that everyone can store, use, trace and report correctly. The heading comes from the older EU GDP guideline, where a wholesaler working in another Member State informs that country's authority. The US has no rule with this title.
+- Meaning: the right information travels with the medicine and reaches the right person in time
+- Origin: the older EU GDP guideline; in the US the duties are spread over FDA, State and DEA rules
+> Who needs what? The wholesaler and transporter need the storage condition, lot, expiry and handling warnings. The pharmacy or hospital needs genuineness, expiry, prescribing information and recall notices. The patient needs directions, warnings and storage at home. And the regulator needs to know about defects, adverse events, recalls, illegitimate products and shortages.
+- Wholesaler and transporter: storage condition, lot, expiry, handling warnings
+- Pharmacy or hospital: genuineness, expiry, prescribing information, recall notice
+- Patient: directions, warnings, storage at home
+- Regulator: defects, adverse events, recalls, illegitimate products, shortages
+> In normal times, the product carries its label, the Prescribing Information, and a Medication Guide for certain higher-risk drugs. The TI gives the product, strength, dosage form, NDC, container size and number, lot, date, seller and buyer. In the TS, the seller states that it is authorised, and did not knowingly ship a suspect or illegitimate product.
+# In normal times
+- Label: name, strength, lot, expiry, storage; plus Prescribing Information and, for certain higher-risk drugs, a Medication Guide; false labeling makes a drug misbranded
+- Transaction Information: product, strength, dosage form, NDC, container size and number, lot, date, seller and buyer
+- Transaction Statement: the seller is authorised and did not knowingly ship a suspect or illegitimate product
+> The State receives company names, addresses, sites, owners and any changes. FDA receives licence details from wholesalers and 3PLs every year, between 1 January and 31 March. And DEA receives a registration: Form 225 for distributors and manufacturers, Form 224 for pharmacies and hospitals.
+- To the State: company names, addresses, sites, owners, and any changes
+- To FDA: wholesalers and 3PLs report licence details every year (1 January to 31 March) through CDER Direct
+- To DEA: registration on Form 225 (distributors, manufacturers) or Form 224 (pharmacies, hospitals)
+> When something goes wrong, a clock starts. Illegitimate product confirmed: Form 3911, in 24 hours. A quality defect in a distributed product: the Field Alert Report, Form 3331a, in 3 working days.
+# When something goes wrong
+|! Problem | Form | Who | Time limit
+| Illegitimate product confirmed | FDA 3911 | Trading partner | 24 hours
+| Quality defect in a distributed NDA/ANDA product | FDA 3331a (Field Alert Report) | NDA/ANDA holder | 3 working days
+- Form 3911: three uses: first notification, follow-up, request for termination
+> A serious and unexpected adverse event: Form 3500A, in 15 calendar days. A deviation in a biological product: Form 3486, in 45 calendar days.
+|! Problem | Form | Who | Time limit
+| Serious and unexpected adverse event | FDA 3500A (MedWatch) | Company | 15 calendar days
+| Deviation in a distributed biological product | FDA 3486 | Licence holder | 45 calendar days
+> Theft of a controlled drug: DEA Form 106, with notice in 1 business day, and the form in 45 days. Theft of samples: notify in 5 working days, and report in 30 days.
+|! Problem | Form | Who | Time limit
+| Theft or significant loss of a controlled drug | DEA 106 | DEA registrant | Notice 1 business day; form 45 days
+| Theft or significant loss of samples | Written report | Manufacturer or distributor | Notify 5 working days; report 30 days
+> A drug shortage: generally 6 months before. A doctor or patient can report on Form 3500 or 3500B, with no fixed limit.
+|! Problem | Form | Who | Time limit
+| Drug shortage or stopping production | Notification | Manufacturer | Generally 6 months before
+| Voluntary report by a doctor or patient | FDA 3500 / 3500B | Anyone | No fixed limit
+- Request from an official: during a recall or investigation, reply within 24 hours, or another reasonable time that is set
+
+@u4-16 Suspect products and recalls | 10. Suspect products and the recall system
+> A suspect product: there is reason to believe it may be fake, stolen, diverted, intentionally adulterated or unfit. Quarantine it, and investigate. An illegitimate product: there is credible evidence that it is so. Keep it out of the market, send Form 3911, and tell trading partners within 24 hours.
+- Suspect product: reason to believe it may be fake, stolen, diverted, intentionally adulterated or unfit; quarantine and investigate
+- Illegitimate product: credible evidence that it is so; keep out of the market; Form 3911 and tell trading partners within 24 hours
+> Know the warning signs. An unknown seller. A very low price. Missing or wrong TI or TS. A damaged seal. Spelling mistakes. And a lot or expiry that does not match.
+- Warning signs: unknown seller, very low price, missing or wrong TI/TS, damaged seal, spelling mistakes, lot or expiry not matching
+> An authorised trading partner has papers. A manufacturer or repackager is registered with FDA. A wholesaler or 3PL has a valid licence, and reports to FDA every year. A pharmacy or hospital has a valid State licence.
+- Manufacturer or repackager: registered with FDA
+- Wholesaler or 3PL: valid licence and yearly reporting to FDA
+- Pharmacy or hospital: valid State licence
+> A recall means removing or correcting a marketed product that breaks the law. Most drug recalls are voluntary, done by the company; FDA can also request one. A market withdrawal is for a minor fault, or no fault, where FDA would not take legal action. In a stock recovery, the product has not yet left the company's control.
+- Recall: removing or correcting a marketed product that breaks the law; mostly voluntary, FDA can also request one
+- Market withdrawal: minor fault, or no fault, where FDA would not take legal action
+- Stock recovery: the product has not yet left the company's control
+> The recall class shows the health risk. Class 1: may cause serious harm or death. Class 2: temporary or reversible harm. Class 3: harm is unlikely.
+- Class I: may cause serious harm or death
+- Class II: temporary or reversible harm
+- Class III: harm is unlikely
+> The recall letter gives the product, lot, reason and action: stop, quarantine, return. It also asks the receiver to confirm receipt. The depth shows how far the recall goes: wholesale, retail or consumer level. The effectiveness check confirms that customers received the letter and acted. And a mock recall is a practice run, to see how fast one lot can be traced.
+- Recall letter: product, lot, reason, action (stop, quarantine, return), request to confirm receipt
+- Depth: wholesale, retail or consumer level
+- Effectiveness check: customers received the letter and acted
+- Mock recall: a practice run to see how fast one lot can be traced
+> Now the recall flow. A problem is found, the health risk is judged, and FDA is told. Distribution stops, and the lot is traced from the distribution records. Recall letters go out, and returned stock is kept separate. The quantity shipped is compared with the quantity recovered. The root cause is found, and the recall is closed.
+* Problem found → judge the health risk → FDA told → stop distribution → trace the lot → recall letters → returned stock kept separate → effectiveness check: shipped against recovered → root cause → recall closed
+- Why it matters: wrong or missing information can cause a misbranded product, a failed recall or a missed safety signal
+
+@u4-17 Stability: how long is it good? | 11. Stability testing: rules and principles
+> Every medicine changes with heat, moisture, light and time. Stability testing answers three questions. How long is it good? That is the expiry date. How should it be kept? That is the storage label. Which pack protects it? That is the container.
+- Stability testing answers: how long is it good (expiry date), how should it be kept (storage label), which pack protects it (container)
+> US law asks for a written programme. Sample size and test intervals are based on statistics. The storage conditions of samples are fixed. Test methods are reliable and specific. Testing is done in the same container and closure as sold. Products mixed before use are tested at dispensing and after mixing. And an adequate number of batches is tested. The law gives no figure; three comes from ICH.
+- Written programme: sample size and test intervals based on statistics; sample storage conditions; reliable and specific methods; same container and closure as sold; products mixed before use tested at dispensing and after mixing; adequate number of batches (no figure in law; three comes from ICH)
+> Every product carries an expiry date, linked to its storage condition. A tentative expiry may use accelerated data, but only while full shelf-life studies are still running. The main exemptions are homeopathic products, certain allergenic extracts, and investigational drugs that meet standards during the clinical study.
+- Expiry date: on every product, linked to its storage condition
+- Tentative expiry: accelerated data may support it only while full shelf-life studies are still running
+- Exempt from expiry dating: homeopathic products, certain allergenic extracts, investigational drugs that meet standards during the clinical study
+> FDA has a stability guidance for generics from 2013, with questions and answers from 2014. ICH used to have seven separate stability guidelines.
+- FDA guidance: ANDAs: Stability Testing of Drug Substances and Products (2013), Questions and Answers (2014)
+|! Older ICH | Subject
+| Q1A(R2) | Main stability testing guideline
+| Q1B | Photostability (light)
+| Q1C | New dosage forms
+| Q1D | Bracketing and matrixing
+| Q1E | Evaluation of stability data
+| Q1F | Climatic zones III and IV
+| Q5C | Biotechnological and biological products
+> On 17 November 2026, one single ICH Q1 was adopted, and it replaces them all. FDA's final adoption was not found when these notes were checked, in December 2026.
+- New ICH Q1: adopted 17 November 2026; replaces Q1A to Q1F and Q5C
+- Supporting ICH: Q2(R2) method validation, Q14 method development, Q3A/Q3B impurities, Q6A/Q6B specifications, Q9(R1) risk management
+> Now the principles. Test the real product in its real pack. Test more than one batch, usually three. Long-term testing sets the shelf life, and accelerated testing gives early warning. Use a stability-indicating method, one that can detect breakdown products. Test at fixed time points. Data decides the date and the label. And testing continues after approval.
+# Principles
+- Real product, real pack: and more than one batch, usually three
+- Long-term sets the shelf life: accelerated gives early warning
+- Stability-indicating method: can detect breakdown products
+- Fixed time points: results must stay within limits
+- Data decides: the expiry date and label; a clear temperature range, not words like "ambient"
+- Testing continues: after approval
+> What is tested? For all products: appearance, assay and degradation products. For tablets and capsules: dissolution, moisture and hardness. For liquids and injections: pH, clarity, particles, preservative content and sterility. For biological products: potency and purity.
+- All products: appearance, assay (drug content), degradation products
+- Tablets and capsules: dissolution, moisture, hardness
+- Liquids and injections: pH, clarity, particles, preservative content, sterility
+- Biological products: potency (strength of biological effect), purity
+
+@u4-18 Stability: chambers and climate zones | 11. Stability testing: studies and conditions
+> These chambers hold time inside. The long-term study uses the real label condition. It is the main proof of shelf life. The accelerated study runs at 40 degrees and 75 percent humidity for 6 months, for early information. The intermediate study, at 30 degrees and 65 percent, is done if the accelerated study shows significant change, and long-term is at 25 degrees and 60 percent.
+- Long-term: real label condition; main proof of shelf life
+- Accelerated: 40°C/75% RH for 6 months; early information
+- Intermediate: 30°C/65% RH; if accelerated shows significant change and long-term is at 25°C/60% RH
+> Stress testing uses heat, humidity, light, acid, base and oxidation, to show how the drug breaks down. Photostability uses strong light: at least 1.2 million lux hours. In-use studies cover the time after opening or mixing. Freeze-thaw cycling copies problems during transport. And the ongoing study tests at least one production batch of each strength every year.
+- Stress testing: forced degradation; heat, humidity, light, acid, base, oxidation; shows how the drug breaks down
+- Photostability: at least 1.2 million lux hours of light and 200 watt hours/m² of near-UV
+- In-use: after opening or mixing
+- Freeze-thaw: temperature cycling; copies problems during transport
+- Ongoing: at least one production batch of each strength every year
+> The long-term condition follows the climate. Zones 1 and 2, such as the US and EU: 25 degrees and 60 percent, or 30 and 65. Zone 3, hot and dry: 30 and 35, or 30 and 65. Zone 4a, hot and humid: 30 and 65. Zone 4b, hot and very humid: 30 and 75. The accelerated condition is the same for all: 40 and 75.
+|! Product or zone | Long-term | Accelerated
+| Zones I and II (US, EU) | 25°C/60% RH or 30°C/65% RH | 40°C/75% RH
+| Zone III (hot, dry) | 30°C/35% RH or 30°C/65% RH | 40°C/75% RH
+| Zone IVa (hot, humid) | 30°C/65% RH | 40°C/75% RH
+| Zone IVb (hot, very humid) | 30°C/75% RH | 40°C/75% RH
+> A refrigerated product stays at 5 plus or minus 3, and its accelerated condition is 25 and 60. A frozen product stays at minus 20 plus or minus 5, or as labelled. A water-based product in semi-permeable plastic, which lets water escape, is tested in dry air, and a water loss of 5 percent or more is a significant change. The tolerance is plus or minus 2 degrees, and 5 percent humidity.
+|! Product or zone | Long-term | Accelerated
+| Refrigerated product | 5 ± 3°C | 25°C/60% RH
+| Frozen product | −20 ± 5°C or as labelled | Short tests for excursions
+| Water-based product in semi-permeable plastic | 25°C/40% RH or 30°C/35% RH | 40°C, not more than 25% RH
+- Semi-permeable pack: plastic that lets water escape; water loss of 5% or more is a significant change
+- Tolerance: ± 2°C and ± 5% RH (RH = relative humidity)
+> Two designs reduce the number of tests. Bracketing tests only the extremes. For Metformin 250, 500 and 1000 milligrams of similar composition, test 250 and 1000, and 500 is taken as covered. Matrixing tests only some samples at each time point, and different samples at the next one. Both need scientific justification.
+- Bracketing: test only the extremes of strength or pack size (Metformin 250 and 1000 mg cover 500 mg)
+- Matrixing: only some samples at each time point, different samples at the next, so all are covered over time
+> Long-term samples are tested at 0, 3, 6, 9, 12, 18 and 24 months, then yearly. Accelerated: 0, 3 and 6 months. Intermediate: 0, 6, 9 and 12. A new drug application needs 3 batches, with 12 months long-term and 6 months accelerated. A generic needs 3 batches, with 6 and 6. A biological product needs 3 batches, with long-term data through the proposed shelf life.
+- Time points: long-term 0, 3, 6, 9, 12, 18, 24 months, then yearly; accelerated 0, 3, 6; intermediate 0, 6, 9, 12
+|! Application | Batches | Data
+| NDA | 3 | 12 months long-term + 6 months accelerated
+| ANDA | 3 | 6 months long-term + 6 months accelerated
+| Biological product | 3 | Long-term data through the proposed shelf life + 6 months accelerated
+
+@u4-19 Stability: change, and the heat score | 11. Stability testing: significant change and MKT
+> When is a change serious? Any one of these is a significant change. The assay changes by 5 percent or more from the start. A degradation product crosses its limit. Appearance, physical properties, pH or dissolution fails. Or biological potency fails.
+# Significant change (any one)
+- Assay: changes by 5% or more from the start
+- Degradation product: crosses its limit
+- Physical failure: appearance, physical properties, pH or dissolution fails
+- Biological potency: fails
+> Extrapolation means giving a shelf life longer than the real long-term data. It is allowed only within limits, when accelerated data shows no significant change, and the data supports it.
+- Extrapolation: a shelf life longer than the real long-term data; only within limits, when accelerated data shows no significant change
+> Here stability meets GDP. The storage condition on the label comes from stability data. Every warehouse and every truck must follow it.
+- Link with GDP: the label storage condition comes from stability data; every warehouse and truck must follow it
+> A truck became hot for a few hours. How do we judge it? With the mean kinetic temperature, the MKT: one number that shows the total heat stress over time. It is slightly higher than the simple average, because hot periods do more damage. It is used to judge excursions, not to excuse poor storage.
+- Mean Kinetic Temperature: MKT, one number for the total heat stress over time; slightly higher than the simple average because hot periods do more damage; judges excursions, does not excuse poor storage
+- Formula: T(MKT) = (ΔH/R) ÷ {−ln [ (e^(−ΔH/RT1) + e^(−ΔH/RT2) + ... + e^(−ΔH/RTn)) ÷ n ]}
+- Symbols: ΔH heat of activation (usually 83.144 kJ/mol), R gas constant (0.0083144 kJ/mol·K), T in kelvin, n number of readings
+> For controlled room temperature, 20 to 25 degrees, USP allows excursions of 15 to 30, if the MKT is not above 25. Spikes up to 40 are allowed for not more than 24 hours. In 2026 USP proposed 15 to 25 degrees; it is not official yet.
+- USP room temperature: 20 to 25°C; excursions 15 to 30°C if MKT is not above 25°C; spikes up to 40°C for not more than 24 hours
+- 2026 proposal: 15 to 25°C; not official yet
+> The whole flow. Stress testing gives a stability-indicating method. The protocol puts 3 batches in long-term and accelerated chambers. Samples are tested at each time point, and the data is evaluated. The shelf life and storage label are fixed. After approval, 1 batch a year is tested, and a failure means a Field Alert Report. In the dossier, stability is in Module 3.
+* Stress testing → stability-indicating method → protocol → 3 batches in long-term + accelerated chambers → test at time points → evaluate → fix shelf life and label → after approval, 1 batch a year → failure: Field Alert Report
+- Records: protocol, chamber logs, results and report; Module 3 of the CTD
+
+@u4-20 WHO: storage and distribution together | 12. WHO GDP
+> The WHO document is called Good Storage and Distribution Practices for Medical Products, from 2020. The earlier GDP guide was from 2010. The main idea: storage and distribution are in one guideline. It applies to everyone, from the manufacturer's site to the person giving the product to the patient. It becomes law only when a country adopts it.
+- Document: Good storage and distribution practices for medical products (TRS 1025, Annex 7, 2020); earlier GDP guide 2010
+- Main idea: storage (GSP) and distribution (GDP) in one guideline
+- Applies to: everyone from the manufacturer's site to the person giving the product to the patient
+- Status: guidance; law only when a country adopts it
+> It has 21 sections. Group them, to remember. The basics: introduction, scope, glossary and general principles. The quality system: quality management, risk management and management review. When things go wrong: complaints, returned goods, recalls, and falsified products.
+# 21 sections in groups
+- Basics: introduction; scope; glossary; general principles
+- Quality system: quality management; quality risk management; management review
+- When things go wrong: complaints; returned goods; recalls; substandard and falsified products
+> Checking: self-inspection, and inspection of storage and distribution facilities. Resources: premises, stock control and rotation, equipment, qualification and validation, and personnel. And daily work: documentation, activities and operations, and outsourced activities.
+- Checking: self-inspection; inspection of storage and distribution facilities
+- Resources: premises; stock control and rotation; equipment; qualification and validation; personnel
+- Daily work: documentation; activities and operations; outsourced activities
+> The key requirements. There is a quality policy and an organisation chart, and senior management is finally responsible. Goods are kept off the floor and out of direct sunlight, with pest control, temperature mapping, calibrated monitors and FEFO. In transport, label conditions are kept, and deviations are reported to the supplier, distributor and receiver.
+# Key requirements
+- Senior management: finally responsible; quality policy and organisation chart
+- Premises: goods off the floor, out of direct sunlight; pest control, temperature mapping, calibrated monitors, FEFO
+- Transport: label conditions kept; deviations reported to supplier, distributor and receiver
+> Returned goods are quarantined, and destroyed unless quality is certain. The recall procedure is checked every year, and the final report compares delivered and recovered quantities. Falsified products are kept separate, reported, and never re-enter the market. Outsourced work has a written contract, and the contractor is assessed and audited. This is the common base document for many national guidelines, including India's.
+- Returned goods: quarantine on receipt; destroy unless quality is certain
+- Recalls: procedure checked every year; final report compares delivered and recovered quantities
+- Falsified products: separate, reported, never re-enter the market
+- Outsourced work: written contract; contractor assessed beforehand and audited
+- Self-inspection: yearly schedule and an unbiased team
+- Why it matters: the common base document for many national guidelines, including India's
+
+@u4-21 USP: the same genuine product | 13. USP GDP: supply chain integrity
+> USP, the United States Pharmacopeia, is the official US book of drug standards. Chapters numbered above 1000 are normally informational, which means guidance. Supply chain integrity means the product that reaches the patient is the same genuine, undamaged product that left the manufacturer.
+- USP: United States Pharmacopeia, the official US book of drug standards; chapters above 1000 are normally informational (guidance)
+- Supply chain integrity: the product that reaches the patient is the same genuine, undamaged product that left the manufacturer
+> Four chapters matter for GDP. 1079 is the main one: risks and mitigation strategies for storage and transportation. 1079.2 shows how to judge temperature excursions with MKT.
+|! Chapter | Title | Use in GDP
+| <1079> | Risks and Mitigation Strategies for the Storage and Transportation of Finished Drug Products | Main USP GDP chapter; older title: Good Storage and Distribution Practices
+| <1079.2> | Mean Kinetic Temperature in the Evaluation of Temperature Excursions | How to judge excursions
+> 1083 is supplier qualification. And 659 defines the storage terms.
+|! Chapter | Title | Use in GDP
+| <1083> | Supplier Qualification | Selecting, approving and monitoring suppliers
+| <659> | Packaging and Storage Requirements | Defines storage terms
+- Remember: <1083> was first proposed in 2012 as "Good Distribution Practices, Supply Chain Integrity"; USP now uses that number for Supplier Qualification
+> USP GDP has five elements: a quality management system, premises and equipment, personnel, documentation, and a risk-based approach. Find the risk, reduce it, and prove the control works.
+- Elements: quality management system; premises and equipment; personnel; documentation; risk-based approach (find the risk, reduce it, prove the control works)
+> Match each threat with its control. Counterfeit: serial numbers, a 2D barcode or RFID, tamper-evident packs and pedigree. Theft: secure parking, seals, GPS and alarms. Diversion: customer checks, and watching unusual orders. Adulteration: supplier audits and testing. Unsafe import: risk assessment and trusted supplier partnerships.
+- Counterfeit: serial numbers, 2D barcode or RFID, tamper-evident packs, pedigree
+- Theft: secure parking, seals, GPS, alarms, action plan after theft
+- Diversion: customer checks, watching unusual orders
+- Adulteration: supplier audits and testing
+- Unsafe import: risk assessment and trusted supplier partnerships
+> The integrity flow: qualify the supplier. Use secure, mapped storage. Use a serialised, tamper-evident pack. Monitor the transport. The receiver verifies, and a suspect product is quarantined and reported. USP explains good practice. DSCSA makes traceability compulsory.
+* Qualify supplier → secure, mapped storage → serialised, tamper-evident pack → monitored transport → receiver verifies → suspect product quarantined and reported
+- Why it matters: USP explains good practice; DSCSA makes traceability compulsory
+
+@u4-22 India: GDP on its way to law | 14. Relevant CDSCO guidance
+> In India, the national drug regulator is CDSCO, the Central Drugs Standard Control Organisation. Under the Drugs and Cosmetics Act and the Drugs Rules, no one may sell or distribute drugs without a licence.
+- CDSCO: Central Drugs Standard Control Organisation, India's national drug regulator
+- Legal base: Drugs and Cosmetics Act 1940 and Drugs Rules 1945; no sale or distribution without a licence
+> The wholesale licences are Form 20B for general drugs, and Form 21B for Schedule C and C1 drugs, such as vaccines and injections. You apply on Form 19. The conditions: proper storage, a competent person in charge, and purchase and sale records kept 3 years.
+- Form 20B: wholesale licence for general drugs
+- Form 21B: wholesale licence for Schedule C and C(1) drugs, such as vaccines and injections
+- Form 19: the application
+- Licence conditions: proper storage, a competent person in charge, purchase and sale records kept 3 years
+> The CDSCO GDP guideline is in line with WHO. It asks for a responsible person at each site, written job descriptions, and GDP training with records. It asks for separate areas for quarantined, rejected, returned, recalled and spurious products, with pest control and FEFO. And for temperature mapping and calibrated monitors, with records kept for the shelf life plus one year.
+# CDSCO GDP guideline
+- Responsible person: at each site; written job descriptions; GDP training with records
+- Premises: separate areas for quarantined, rejected, returned, recalled and spurious products; pest control; FEFO
+- Temperature: mapping, calibrated monitors; records kept for shelf life plus one year
+> In transport: label conditions, loggers calibrated at least yearly, and a written agreement with transporters. Returns: quarantine, and a risk-based assessment. The recall procedure is reviewed yearly. Spurious products are kept separate, labelled not for sale, and the authority is informed. Self-inspection is independent, on a yearly schedule.
+- Transport: label conditions; loggers calibrated at least yearly; written agreement with transporters
+- Returns and recalls: quarantine and risk-based assessment; recall procedure reviewed yearly
+- Spurious products: separate, label "not for sale", inform the authority
+- Self-inspection: independent, on a yearly schedule
+> See how it is becoming law. October 2012: a guideline for biological products. September 2018: a draft for all pharmaceutical products. In 2018 and 2019, the Drugs Technical Advisory Board, DTAB, agreed to add GDP as a separate Schedule. In 2024, a revised draft, in line with WHO.
+|! Date | Step
+| October 2012 | CDSCO GDP guideline for biological products
+| September 2018 | Draft GDP guideline for all pharmaceutical products
+| 2018 and 2019 | DTAB agrees to add GDP as a separate Schedule
+| 2024 | Revised draft in line with WHO
+| 16 February 2026 | DTAB agrees to amend the Drugs Rules
+| 4 November 2026 | Draft notification G.S.R. 984(E): licensees shall comply with the GDP guidelines
+| 12 November 2026 | Published in the Gazette; 30 days for comments
+> On 16 February 2026, DTAB agreed to amend the Drugs Rules. On 4 November 2026 came the draft notification: licensees shall comply with the GDP guidelines. It was published in the Gazette on 12 November, with 30 days for comments. In December 2026 it is still a draft, not yet in force. Once final, GDP moves from guidance to a licence condition, for importers, manufacturers, wholesalers and retailers.
+- Status: a draft, not yet in force (December 2026)
+- Why it matters: once final, GDP moves from guidance to a licence condition for importers, manufacturers, wholesalers and retailers
+
+@u4-23 Six ISO standards that help | 15. Relevant ISO standards
+> ISO standards are voluntary. They support GDP, but an ISO certificate does not replace a drug licence, or a GDP inspection.
+- ISO standards: voluntary; a certificate does not replace a drug licence or a GDP inspection
+> ISO 9001 is the quality management system: SOPs, audits, CAPA and management review. The 2026 edition replaces the 2015 one, with a change-over until 30 September 2029. ISO 13485 is quality management for medical devices, and it is now part of the US device quality rule. ISO 28000 is security management. It controls theft, tampering and counterfeiting.
+- ISO 9001:2026: quality management systems; SOPs, audits, CAPA, management review; replaces the 2015 edition (change-over until 30 September 2029)
+- ISO 13485:2016: quality management for medical devices; storage, handling and traceability; now part of the US device quality rule
+- ISO 28000:2022: security management; controls theft, tampering and counterfeiting
+> ISO 17025 gives reliable calibration of loggers and thermometers. ISO 31000 is risk management, for routes, storage and suppliers. And ISO 27001 is information security. It protects electronic records.
+- ISO/IEC 17025:2017: testing and calibration laboratories; reliable calibration of loggers and thermometers
+- ISO 31000:2018: risk management; route, storage and supplier risk assessment
+- ISO/IEC 27001:2022: information security; protects electronic records
+> They fit together. ISO 9001 builds the quality system. ISO 28000 adds security.
+- Together: ISO 9001 builds the system, ISO 28000 adds security, ISO 17025 makes readings reliable, national GDP rules add the legal duties
+# Reference names (only to look up)
+- US: Federal Food, Drug, and Cosmetic Act; DSCSA (2013); 21 CFR Part 7 (recalls), Part 201 (labelling), Parts 203 and 205 (samples, wholesalers), Part 208 (Medication Guides), Part 211 (cGMP), Part 314 (NDA/ANDA reports), Part 600 (biologics), Part 820 (devices), Parts 1301, 1305 and 1317 (DEA)
+> ISO 17025 makes temperature readings reliable. And national GDP rules add the legal duties.
+- EU: Directive 2001/83/EC; Guidelines 2013/C 343/01
+- WHO: Good storage and distribution practices for medical products, TRS 1025, Annex 7 (2020); the earlier WHO GDP guide was TRS 957, Annex 5 (2010)
+- PIC/S: Guide to GDP, PE 011-1 (2014)
+- India: Drugs and Cosmetics Act 1940; Drugs Rules 1945; draft G.S.R. 984(E), 2026
+> They are useful evidence of a working system, in tenders and customer audits.
+- Why it matters: useful evidence of a working system in tenders and customer audits

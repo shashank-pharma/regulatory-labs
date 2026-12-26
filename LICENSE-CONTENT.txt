@@ -1,0 +1,24 @@
+Regulatory Labs: licence of the content
+
+The films, text, voice, pictures and 3D scenes of Regulatory Labs
+Copyright (c) 2026 Shashank Limje
+are licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+
+In short: https://creativecommons.org/licenses/by-sa/4.0/
+Full legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+This covers everything in these folders:
+  content/    scenes, voice, pictures, captions and key points
+  script/     the narration and key points as text
+  work/tts/   the same narration, prepared for the voice, with timings
+
+You may share and change this content, also commercially, if you
+  - name the author: "Regulatory Labs by Shashank Limje, CC BY-SA 4.0"
+  - link to the licence and say what you changed
+  - share your changed version under the same licence.
+
+Faculty lecture notes were used with permission.
+Videos that faculty add on the website are not part of this licence. They belong to the people who made them.
+
+All other files are code under the MIT licence, see LICENSE.txt.
+Parts made by others keep their own licences, see README.md.

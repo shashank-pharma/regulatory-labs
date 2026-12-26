@@ -1,0 +1,216 @@
+@u3-01 When the notebook became a computer | 1. GALP: introduction
+> In an old laboratory, every result was written on paper. Then the computers arrived. Now a result could be changed or lost with one click, and who would notice?
+* Paper became computers. The rules had to follow.
+> GALP means Good Automated Laboratory Practices. These practices make sure that data entered, processed, stored and reported by automated lab systems is accurate, secure and traceable. The main system is the LIMS: software that manages lab samples, tests, results and reports.
+- GALP: practices that make sure data entered, processed, stored and reported by automated lab systems is accurate, secure and traceable
+- LIMS: software that manages lab samples, tests, results and reports
+> It was issued by the US Environmental Protection Agency, the EPA. The draft came in 1990, and the final version in 1995.
+- Issued by: US EPA (Environmental Protection Agency); draft 1990, final version 1995
+> Why was it needed? Labs moved from paper to computers, but GLP was written for paper. And EPA found data manipulation and data loss in computerised labs.
+- Why needed: labs moved to computers, but GLP was written for paper; EPA found data manipulation and data loss
+> GALP is guidance, not law. It applies GLP principles to computer systems. Pharma labs use it together with Part 11, which is the legal FDA rule for electronic records.
+- Nature: guidance, not law; applies GLP principles to computer systems
+- Part 11: the legal FDA rule for electronic records; pharma labs use it together with GALP
+> In this unit, we follow one small test result on its way through the system. Here it is, this bright cube. It is only to help you picture things.
+* The bright cube is one test result. Follow it through the unit.
+
+@u3-02 The six principles | 2. Principles of GALP
+> GALP has six principles. Principle one is data. The integrity of all data must be assured during entry, transfer, calculation, storage and recall. Our cube must be the same at every stop.
+- Data: integrity of all data assured during entry, transfer, calculation, storage and recall
+> Principle two is formulae. The formulas and algorithms used in the system must be accurate and appropriate.
+- Formulae: formulas and algorithms must be accurate and appropriate
+> Principle three is audit. Every data entry and every change must be traceable to the person who made it. This is the audit trail.
+- Audit: every data entry and change is traceable to the person who made it (audit trail)
+> Principle four is change. There is one consistent change control procedure for hardware and software.
+- Change: consistent change control procedure for hardware and software
+> Principle five is SOPs: complete procedures for the control and use of the system.
+- SOPs: complete, for control and use of the system
+> And principle six is disaster: backup, recovery and continuity plans, in case the system fails.
+- Disaster: backup, recovery and continuity plans in case the system fails
+
+@u3-03 What GALP asks for | 3. GALP requirements
+> Eleven requirements turn the principles into daily work. Start with laboratory management. It makes sure GALP is followed, appoints a Responsible Person for the LIMS, makes sure a quality assurance unit exists, and provides resources.
+- Laboratory management: makes sure GALP is followed, appoints a Responsible Person for the LIMS, makes sure a QAU exists, provides resources
+> Personnel: every user, developer and manager has the right education, training and experience, and records of these are kept. The Quality Assurance Unit inspects and audits the LIMS regularly, checks that SOPs are followed, and reports problems to management.
+- Personnel: right education, training and experience for every user, developer and manager; records kept
+- Quality Assurance Unit: inspects and audits the LIMS regularly, checks SOPs are followed, reports problems to management
+> LIMS raw data is clearly defined. Each entry records who, when, and which instrument. And the data can be reconstructed and printed in readable form.
+- LIMS raw data: clearly defined; each entry records who, when and which instrument; can be reconstructed and printed in readable form
+> The software is documented and validated. Version control and change control are in place, and historical versions are kept.
+- Software: documented and validated; version control and change control; historical versions kept
+> Security is physical and logical. Every person has a unique user ID and password, and access levels depend on the role.
+- Security: physical and logical; unique user IDs and passwords; role-based access levels
+> Hardware has a suitable design and capacity, with installation records, maintenance logs and problem logs.
+- Hardware: suitable design and capacity; installation records, maintenance logs, problem logs
+> Comprehensive testing means the full system is tested before use, and after every change. This is validation. Test plans and results are documented.
+- Comprehensive testing: full system tested before use and after every change (validation); test plans and results documented
+> Records retention: raw data, documentation and audit trails are kept for the required period, and they stay readable throughout.
+- Records retention: raw data, documentation and audit trails kept for the required period, readable throughout
+> Facilities give a suitable environment and a stable power supply, with protection from fire, water and extreme temperature. And last, SOPs: written procedures for all system activities.
+- Facilities: suitable environment, stable power supply, protection from fire, water and extreme temperature
+- SOPs: written procedures for all system activities
+
+@u3-04 The SOP shelf | 4. SOPs of GALP
+> Here is the SOP shelf. The first four guard the way in. Security: physical and password access. Raw data definition: what counts as raw data for each test. Data entry: the method, and identification of the person entering data. Verification: checks on data entered by hand and electronically.
+- Security: physical and password access
+- Raw data definition: what counts as raw data for each test
+- Data entry: the method, and identification of the person entering data
+- Verification of input data: checks on manually and electronically entered data
+> The next three guide the daily work. Error codes: what each code means, and what corrective action to take. Changes to data: the original value is kept, and a reason is recorded. And data analysis, processing, storage and retrieval.
+- Error codes: what each code means and what corrective action to take
+- Changes to data: original value kept, reason recorded
+- Data analysis: processing, storage and retrieval too
+> The last four keep the system alive. Backup and recovery: how often, the storage location, and restore testing. Hardware maintenance: preventive and corrective. Electronic reporting, if used. And change control for software and hardware.
+- Backup and recovery: how often, storage location, restore testing
+- Hardware maintenance: preventive and corrective
+- Electronic reporting: if used
+- Change control: for software and hardware
+> The SOPs themselves are controlled too. They are approved before use, available at the workplace, and reviewed regularly. Old versions are archived in a historical file.
+- SOP control: approved before use, available at the workplace, reviewed regularly; old versions archived in a historical file
+
+@u3-05 No training, no key | 5. Training documentation
+> Both GALP and Part 11 require that the people who develop, maintain or use the system are trained. The access rule is easy to picture. No training, no key. System access is given only after training.
+- Why: both GALP and Part 11 require training of people who develop, maintain or use the system
+- Access rule: system access is given only after training
+> The training file has five parts. A job description for each role. A CV, showing qualifications. A training matrix: which person must be trained on which SOP or system. The training record: date, topic and SOP version, trainer, and trainee signature. And an effectiveness check: a test, or observed practice.
+- Job description: for each role
+- CV: shows qualifications
+- Training matrix: which person must be trained on which SOP or system
+- Training record: date, topic and SOP version, trainer, trainee signature
+- Effectiveness check: a test or observed practice
+> When an SOP or the software changes, people are retrained.
+- Retraining: when an SOP or the software changes
+> The accountability policy says that each person is responsible for the actions done under their electronic signature.
+- Accountability policy: each person is responsible for actions done under their electronic signature
+> And training records are kept as long as the related system and study records.
+- Retention: as long as the related system and study records
+
+@u3-06 Part 11: electronic equals paper | 6. Part 11: purpose, scope and key terms
+> Now the legal rule. Part 11 is a US FDA regulation, issued in 1997. Its purpose: electronic records and electronic signatures are treated as trustworthy, reliable, and equal to paper records and handwritten signatures.
+- Part 11: US FDA regulation, issued in 1997
+- Purpose: electronic records and signatures are trustworthy, reliable and equal to paper records and handwritten signatures
+> It applies to all electronic records required by FDA rules: GLP, GMP and GCP records, and submissions.
+- Applies to: all electronic records required by FDA rules (GLP, GMP and GCP records, and submissions)
+> In 2003, FDA published the Scope and Application guidance. Part 11 is read narrowly, and in a risk-based way. FDA uses enforcement discretion, which means it does not strictly enforce, for validation, audit trails, record retention, copies and legacy systems, provided the underlying rules are met.
+- 2003 guidance: "Scope and Application"; read narrowly and in a risk-based way
+- Enforcement discretion: FDA does not strictly enforce for validation, audit trails, record retention, copies and legacy systems, if the underlying (predicate) rules are met
+> The European equivalent is GMP Annex 11, on computerised systems. In India, the IT Act 2000 gives legal recognition to electronic records and digital signatures, and Indian exporters follow Part 11.
+- EU equivalent: EU GMP Annex 11 (Computerised Systems)
+- India: IT Act 2000 gives legal recognition to e-records and digital signatures; exporters follow Part 11
+> Four terms matter. In a closed system, access is controlled by the people responsible for the records, as in an in-house LIMS. In an open system, access is not controlled by them, as with internet-based systems. These need extra encryption and digital signatures.
+- Closed system: access controlled by the people responsible for the records, such as an in-house LIMS
+- Open system: access not controlled by them, such as internet-based systems; needs extra encryption and digital signatures
+> An electronic signature is a computer data compilation of symbols, which a person uses as the legal equivalent of a handwritten signature. And biometrics means identity confirmed by physical features, such as a fingerprint or retina.
+- Electronic signature: a computer data compilation of symbols used as the legal equivalent of a handwritten signature
+- Biometrics: identity confirmed by physical features such as a fingerprint or retina
+> The rule has three subparts. A is General Provisions: the scope, the implementation and the definitions. It says electronic records can replace paper, if Part 11 is met. B is Electronic Records. And C is Electronic Signatures.
+|! Subpart | Title | Covers
+| A | General Provisions | Scope, implementation, definitions
+| B | Electronic Records | Closed and open system controls, signature manifestations, signature/record linking
+| C | Electronic Signatures | General requirements, signature components, ID code and password controls
+
+@u3-07 Part 11: guarding the record | 6. Part 11, Subpart B
+> Subpart B guards the record. Our result enters a closed system, and eleven controls stand around it. First, validation: the system is accurate and reliable, and it can detect altered records. Second, copies: accurate and complete copies can be produced for FDA, readable and electronic. Third, protection: records can be retrieved for the full retention period.
+# Closed system: 11 controls
+- Validation: accuracy and reliability, and the ability to detect altered records
+- Copies: accurate and complete, in readable and electronic form, for FDA
+- Protection of records: retrievable for the full retention period
+> Fourth, limited access: only authorised persons get in. Fifth, the audit trail. It is secure, computer-generated and time-stamped. It records who created, changed or deleted data, and when. The old value stays visible, and the trail is kept as long as the record.
+- Limited access: authorised persons only
+- Audit trail: secure, computer-generated, time-stamped; who created, changed or deleted data and when; old value stays visible; kept as long as the record
+> Sixth, operational system checks enforce the correct order of steps. Seventh, authority checks: only authorised people can sign, change records or use the system. Eighth, device checks confirm that data comes from a valid terminal or instrument.
+- Operational system checks: enforce the correct order of steps
+- Authority checks: only authorised people can sign, change records or use the system
+- Device checks: data comes from a valid terminal or instrument
+> Ninth, training of developers, maintainers and users. Tenth, written policies that hold people accountable for their electronic signatures. Eleventh, control of system documentation: the distribution, access and change control of manuals and SOPs.
+- Training: developers, maintainers and users
+- Written policies: hold people accountable for their e-signatures
+- System documentation: distribution, access and change control of manuals and SOPs
+> An open system needs all of these controls, plus encryption and digital signature standards.
+# Open system
+- Open system: all closed-system controls plus encryption and digital signature standards
+> When a record is signed, it must show three things. The printed name of the signer. The date and time of signing. And the meaning of the signature: review, approval, responsibility or authorship.
+# Signature manifestations
+- Printed name: of the signer
+- Date and time: of signing
+- Meaning: review, approval, responsibility or authorship
+> And the signature is linked to its record, so it cannot be copied or moved to another record.
+- Signature/record linking: a signature cannot be copied or moved to another record
+
+@u3-08 Part 11: guarding the signature | 6. Part 11, Subpart C
+> Subpart C guards the signature. Each signature is unique to one person. It is never reused, and never reassigned.
+- Unique: each signature belongs to one person; never reused or reassigned
+> The person's identity is verified before a signature is assigned. And the company certifies to FDA, in writing, that its e-signatures are legally binding, equal to handwritten signatures.
+- Identity: verified before a signature is assigned
+- Certification to FDA: in writing; e-signatures are legally binding, equal to handwritten signatures
+> A non-biometric signature needs at least two components, such as a user ID plus a password. In one continuous session, the first signing uses all components, and later signings use at least one.
+- Two components: non-biometric signatures need at least two, such as user ID plus password
+- Continuous session: first signing uses all components; later signings use at least one
+> A biometric signature must be usable only by its genuine owner.
+- Biometric signature: usable only by the genuine owner
+> ID codes and passwords have their own controls. Each combination of ID and password is unique. Passwords are checked and changed periodically. Lost or stolen cards and tokens are deactivated.
+- ID and password: each combination is unique
+- Passwords: checked and changed periodically
+- Lost or stolen: cards and tokens are deactivated
+> Safeguards detect and report unauthorised attempts, such as a lockout after failed logins. And tokens and cards are tested periodically.
+- Safeguards: detect and report unauthorised attempts, such as lockout after failed logins
+- Tokens and cards: tested periodically
+
+@u3-09 The sixteen-point checklist | 7. General checklist of Part 11
+> Now you are the inspector, and here is your checklist. One: is the system validated, with the URS, IQ, OQ, PQ and a validation report? Two: can accurate and complete copies be generated? Three: are records protected and retrievable for the full retention period? Four: is access limited by unique user IDs and role-based rights?
+|! No. | Checkpoint
+| 1 | System validated (URS, IQ/OQ/PQ, validation report)
+| 2 | Accurate and complete copies of records can be generated
+| 3 | Records protected and retrievable for the full retention period (backup and archive)
+| 4 | Access limited by unique user IDs and role-based rights
+> Five: is there a secure, time-stamped audit trail, that cannot be switched off or edited? Six: does a change keep the old value, and record a reason? Seven: are operational, authority and device checks in place? Eight: are all users, developers and administrators trained, with records?
+| 5 | Secure, time-stamped audit trail that cannot be switched off or edited
+| 6 | A change keeps the old value and records a reason
+| 7 | Operational, authority and device checks in place
+| 8 | All users, developers and administrators trained, with records
+> Nine: is there a written accountability policy for e-signatures? Ten: is the system documentation controlled? Eleven: for open systems, are encryption and digital signatures used? Twelve: does each signed record show the name, the date and time, and the meaning?
+| 9 | Written accountability policy for e-signatures
+| 10 | System documentation controlled (SOPs, manuals, change control)
+| 11 | Open systems use encryption and digital signatures
+| 12 | Each signed record shows name, date/time and meaning
+> Thirteen: are signatures linked to their records, so they cannot be copied? Fourteen: are signatures unique, the identity verified, and the certification letter sent to FDA? Fifteen: do signatures use two components, or biometrics? Sixteen: are passwords changed periodically, with lockout and alerts on failed attempts?
+| 13 | Signatures linked to their records so they cannot be copied
+| 14 | Signatures unique, identity verified, certification letter sent to FDA
+| 15 | Two components (ID plus password) or biometrics
+| 16 | Passwords changed periodically, with lockout and alerts on failed attempts
+
+@u3-10 Before you buy the software | 8. Software evaluation checklist
+> This checklist is used before buying or installing lab software, such as LIMS, CDS or ELN. Walk around the box and check thirteen sides. First, the vendor: its quality system, software development life cycle, track record, and a vendor audit or questionnaire. Next, the user requirements: does it meet the URS, and which GAMP category is it?
+- Vendor assessment: quality system (ISO 9001), software development life cycle, track record, vendor audit or questionnaire
+- User requirements: does it meet the URS? Which GAMP category (3, 4 or 5)?
+> Part 11 and GALP features: audit trail, unique logins, role-based access, e-signatures with meaning, and password controls. Data integrity: raw data cannot be deleted or overwritten, calculations can be verified, and original data is kept.
+- Part 11 and GALP features: audit trail, unique logins, role-based access, e-signatures with meaning, password controls
+- Data integrity: raw data cannot be deleted or overwritten; calculations can be verified; original data is kept
+> Validation support: the vendor provides a validation package, with IQ and OQ scripts, test evidence and a traceability matrix. Security: encryption, session time-out, virus protection and network security. Backup and disaster recovery: automatic backup, tested restore, archiving and long-term readability.
+- Validation support: validation package (IQ/OQ scripts, test evidence, traceability matrix)
+- Security: encryption, session time-out, virus protection, network security
+- Backup and disaster recovery: automatic backup, tested restore, archiving, long-term readability
+> Change and version control: controlled updates, release notes and impact assessment. Compatibility: it works with lab instruments, existing IT and operating systems, and supports data migration. Performance: speed, number of users and storage capacity.
+- Change and version control: controlled updates, release notes, impact assessment
+- Compatibility: lab instruments, existing IT and operating systems, data migration
+- Performance: speed, number of users, storage capacity
+> Documentation and training: a user manual, an administrator guide and vendor training. Support and maintenance: a service agreement, error response time and long-term support. And last, the cost: licence, validation, maintenance and upgrades.
+- Documentation and training: user manual, administrator guide, vendor training
+- Support and maintenance: service agreement, error response time, long-term support
+- Cost: licence, validation, maintenance and upgrade costs
+
+@u3-11 The standards behind the system | 9. Relevant ISO and QCI standards
+> Which standards stand behind GALP? The closest ISO equivalent is ISO 17025, on the competence of testing and calibration labs. Its requirement on control of data says the LIMS must be validated, protected from unauthorised access, have recorded changes, and be backed up.
+- ISO/IEC 17025:2017: testing and calibration labs; "control of data and information management": LIMS validated, protected from unauthorised access, changes recorded, backed up; closest ISO equivalent to GALP
+> ISO 27001 is information security management: security, access control, backup and incident handling. ISO 9001 is the quality management system: document control, training and competence, and supplier evaluation.
+- ISO/IEC 27001: information security; security, access control, backup, incident handling
+- ISO 9001: quality management (now the 2026 edition); document control, training and competence, supplier (vendor) evaluation
+> ISO 15189 has requirements for laboratory information systems in clinical labs. And ISO 12207, on software life cycle processes, is the basis for software development by vendors.
+- ISO 15189:2022: medical laboratories; requirements for laboratory information systems
+- ISO/IEC 12207: software life cycle processes; basis for software development by vendors
+> In India, the Quality Council of India was set up in 1997 under DPIIT, as a public-private partnership with CII, FICCI and ASSOCHAM. It is the national accreditation structure of India.
+- QCI: Quality Council of India, 1997, under DPIIT, Ministry of Commerce and Industry; public-private partnership with CII, FICCI and ASSOCHAM; national accreditation structure
+> Under it, NABL accredits labs to ISO 17025 and ISO 15189, and its assessors check LIMS validation, data security and records. NABCB accredits certification bodies, which certify companies to ISO 9001 and ISO 27001. NABH accredits hospitals, and is not directly linked to GALP.
+- NABL: accredits labs to ISO/IEC 17025 and ISO 15189; checks LIMS validation, data security and records
+- NABCB: accredits certification bodies, which certify companies to ISO 9001 and ISO/IEC 27001
+- NABH: accredits hospitals; not directly linked to GALP

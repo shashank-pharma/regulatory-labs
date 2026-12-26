@@ -1,0 +1,15 @@
+// Plays every hands-on task through its own buttons and checks that it can be finished.
+// node tools/tasks.mjs [task ids, or all] [subject]
+import { chromium } from 'playwright';
+const [, , which = 'all', subject = 'mra101t'] = process.argv, only = which === 'all' ? null : which.split(',');
+const b = await chromium.launch({ channel:'chrome', args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--mute-audio'] }); const p = await b.newPage({ viewport:{ width:1200, height:760 } }); p.on('pageerror',e=>console.log('PAGEERR',e.message,(e.stack||'').split('\n')[1]));
+await p.addInitScript(() => { globalThis.__shot = 1; globalThis.requestAnimationFrame = f => setTimeout(() => f(performance.now()), 200); }); await p.goto((process.env.SITE || 'http://localhost:8123/') + '#' + subject); await p.waitForFunction(() => globalThis.__film?.st, null, { timeout:60000, polling:200 });
+const ids = await p.evaluate(() => Object.entries(__film.GAMES).map(([k, g]) => [k, g.kind])), said = await p.evaluate(() => __film.X.tasks); if (ids.length !== said) console.log(`WARN subject.json says ${said} tasks, scenes/tasks.js has ${ids.length}`);
+for (const [id, kind] of ids) { if (only && !only.includes(id)) continue; const u = id[1], k = +id.slice(3); await p.evaluate(h => { location.hash = h; }, `#${subject}/unit${u}-${k}`); await p.waitForFunction(([u, k]) => __film.F.u === u && __film.F.k === k && __film.F.mode === 'film', [+u, k - 1], { timeout: 20000, polling: 100 }); await p.evaluate(i => __film.task(i), id); await p.waitForTimeout(2600); await p.screenshot({ path:`work/shots/t-${id}-a.jpg`, type:'jpeg', quality:85 });
+  const r = await p.evaluate(async ([id, kind]) => { const g = __film.GAMES[id], sl = ms => new Promise(r => setTimeout(r, ms)), op = () => [...document.querySelectorAll('.opts button')], fb = () => document.querySelector('#game [aria-live]').textContent; const log = [];
+    if (kind === 'sort') { for (const [i, it] of g.items.entries()) { if (i === 0) { const w = (it[2] + 1) % g.bins.length; op()[w].click(); log.push(fb()); } op()[it[2]].click(); await sl(60); const n = document.querySelector('.fb .go'); if (!n) { log.push('no Next at ' + i); break; } n.click(); await sl(60); } }
+    else if (kind === 'order') { for (const s of g.steps) { op().find(b => b.textContent === s).click(); await sl(60); } await sl(1700); }
+    else if (kind === 'spot') { for (let i = 0; i < g.items.filter(x => x[4]).length; i++) { op()[0].click(); await sl(60); } await sl(2100); }
+    else { for (const r of document.querySelectorAll('.opts input')) for (const v of [r.min, (+r.min + +r.max) / 2, r.max]) { r.value = v; r.dispatchEvent(new Event('input')); await sl(40); log.push(r.value + ' > ' + fb()); } }
+    return log.concat('END: ' + fb()); }, [id, kind]); console.log(id, kind, '\n   ' + r.join('\n   ')); await p.waitForTimeout(900); await p.screenshot({ path:`work/shots/t-${id}-b.jpg`, type:'jpeg', quality:85 }); }
+await b.close();

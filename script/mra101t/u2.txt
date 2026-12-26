@@ -1,0 +1,424 @@
+@u2-01 What GLP is, and why it was born | 1. Introduction to GLP
+> Before a new medicine is given to people, its safety is studied in the laboratory. Let us follow one study: Drug A, given to rats for 28 days. This example is only to help you picture things.
+- Example: Drug A, given to rats for 28 days
+> GLP means Good Laboratory Practice. It is a quality system for the organisational process and the conditions under which non-clinical health and environmental safety studies are planned, performed, monitored, recorded, archived and reported.
+- GLP (OECD): a quality system for the organisational process and conditions under which non-clinical health and environmental safety studies are planned, performed, monitored, recorded, archived and reported
+> Its purpose is the quality, the integrity and the validity of safety data. Integrity means the data is complete and true. And here is the key point. GLP proves that the data is trustworthy. It does not prove that the drug is safe.
+- Purpose: quality, integrity (complete and true) and validity of safety data
+- Key point: GLP proves the data is trustworthy, not that the drug is safe
+> Non-clinical means done before, or outside, human trials. GLP applies to safety studies in animals, plants, microbes and in vitro systems, when they support an application to the regulator. It does not apply to human trials, which follow GCP, or to manufacture and routine QC, which follow GMP, or to basic exploratory research.
+- Non-clinical: done before or outside human trials
+- Applies to: animal, plant, microbe and in vitro safety studies that support an application
+- Does not apply to: human trials (GCP), manufacture and routine QC (GMP), basic exploratory research
+> So the 28-day rat study of Drug A follows GLP. The assay of its tablets follows GMP.
+* The 28-day rat study of Drug A follows GLP. The assay of its tablets follows GMP.
+> Why was GLP needed? In the early 1970s, FDA found false and poor data. About 40 toxicology laboratories were inspected, and Industrial Bio-Test is the best-known case. The problems were uncalibrated equipment, false or missing records, untrained staff, poor animal care, and results that did not match the raw data.
+- Early 1970s: FDA finds false and poor data; about 40 toxicology laboratories inspected; Industrial Bio-Test (IBT) is the best-known case
+- Problems found: uncalibrated equipment, false or missing records, untrained staff, poor animal care, results not matching raw data
+> In 1976, FDA proposed GLP rules. The final rule was published on 22 December 1978, and came into force in June 1979. The OECD Principles came in 1981, and were revised in 1997. India set up NGCMA in 2002, and on 3 March 2011 it became a full adherent to Mutual Acceptance of Data, MAD.
+|! Year | Event
+| 1976 | FDA proposes GLP rules
+| 22 Dec 1978 | FDA final GLP rule published; in force from June 1979
+| 1981 / 1997 | OECD Principles of GLP / revised
+| 2002 | India sets up NGCMA
+| 3 Mar 2011 | India becomes full adherent to OECD Mutual Acceptance of Data (MAD)
+> What do we gain? No duplicate testing, animals saved, fewer mistakes and mix-ups, no trade barriers, data accepted in many countries, and public health protected.
+- Benefits: no duplicate testing, animals saved, fewer mistakes and mix-ups, no trade barriers, data accepted in many countries (MAD), public health protected
+
+@u2-02 The principles, and GLP beside GMP and GCP | 1. Fundamental points and principles
+> GLP stands on five fundamental points. Resources: people, facilities and equipment. Characterisation: know the test item and the test system. Rules: the protocol and the SOPs. Results: raw data, report and archive. And quality assurance: independent monitoring.
+# Five fundamental points
+- Resources: people, facilities, equipment
+- Characterisation: know the test item and test system
+- Rules: protocol, SOPs
+- Results: raw data, report, archive
+- Quality assurance: independent monitoring
+> The OECD lists ten principles: organisation and personnel; the quality assurance programme; facilities; apparatus, materials and reagents; test systems; test and reference items; SOPs; performance of the study; reporting of results; and storage and retention of records.
+# OECD: 10 principles
+* 1 Organisation and personnel
+* 2 Quality assurance programme
+* 3 Facilities
+* 4 Apparatus, materials and reagents
+* 5 Test systems
+* 6 Test and reference items
+* 7 SOPs
+* 8 Performance of the study
+* 9 Reporting of results
+* 10 Storage and retention of records
+> Now put GLP, GMP and GCP side by side. GLP is for the non-clinical safety study. GMP is for manufacture. GCP is for the human trial.
+|! Point | GLP | GMP | GCP
+| Stage | Non-clinical safety study | Manufacture | Human trial
+| Protects | Integrity of safety data | Product quality | Rights and safety of subjects
+| Key person | Study director | Quality unit | Investigator
+| Plan | Study protocol | Master batch record | Trial protocol
+> What does each one protect? GLP protects the integrity of safety data. GMP protects product quality. GCP protects the rights and safety of the subjects.
+- GLP: protects the integrity of safety data
+- GMP: protects product quality
+- GCP: protects the rights and safety of subjects
+> And who leads? In GLP, the study director, with a study protocol. In GMP, the quality unit, with a master batch record. In GCP, the investigator, with a trial protocol.
+- Study director: leads in GLP
+- Quality unit: leads in GMP
+- Investigator: leads in GCP
+> Why do regulators care so much? FDA accepts non-clinical safety data only when it is GLP compliant, or when the difference is explained. Reliable data protects trial volunteers, and under MAD one study can be accepted in many countries. If GLP is not followed, the study can be rejected, the application delayed, and human volunteers put at risk.
+- Why it matters: FDA accepts non-clinical safety data only when GLP compliant, or the difference is explained; reliable data protects volunteers; one study accepted in many countries under MAD
+- If not followed: study rejected, application delayed, volunteers put at risk
+
+@u2-03 The US rule: words, people and roles | 2. US FDA GLP, Subparts A and B
+> The US GLP rule is binding. It covers non-clinical laboratory studies that support permits for drugs, biologics, devices, animal drugs, and food and colour additives. FDA enforces it through its Bioresearch Monitoring programme. Human studies, clinical studies, field trials in animals and exploratory research are not covered.
+- Meaning: binding US rule for non-clinical laboratory studies that support permits for drugs, biologics, devices, animal drugs, food and colour additives
+- Enforced by: FDA's Bioresearch Monitoring (BIMO) programme
+- Not covered: human studies, clinical studies, field trials in animals, basic exploratory research
+> The rule has subparts, and each one is a place in this test facility. A, general provisions. B, organization and personnel. C, facilities. D, equipment. E, operation.
+|! Subpart | Title | Remember
+| A | General Provisions | Scope, definitions, inspection
+| B | Organization and Personnel | Management, study director, QAU
+| C | Facilities | Separation
+| D | Equipment | Design, calibration
+| E | Testing Facilities Operation | SOPs, reagents, animal care
+> F, test and control articles. G, protocol and conduct. H and I are reserved, with no content. J, records and reports. And K, disqualification.
+|! Subpart | Title | Remember
+| F | Test and Control Articles | Identity, stability, mixtures
+| G | Protocol and Conduct | Written plan, direct recording
+| H, I | Reserved | No content
+| J | Records and Reports | Final report, archives, retention
+| K | Disqualification | Penalty, reinstatement
+> See how they work together for Drug A. The protocol is approved. Drug A is tested for identity and stability. The rats are isolated and checked. A calibrated balance is used, and dosing is done in a separate room. The QAU inspects the dosing, while the study director controls the study. Finally, the report and the QAU statement go to the archive.
+* Protocol approved (G) → Drug A tested (F) → rats isolated and checked (E) → calibrated balance (D) → separate dosing room (C) → QAU inspects, study director controls (B) → report and QAU statement to archive (J)
+> Subpart A gives the words. The test article is the product studied, Drug A. The control article is for comparison. The test system is the animal, plant or microbe; here, the rats. The sponsor starts and supports the study. Raw data are the original records needed to rebuild the study. And a specimen is material taken from the test system for examination, such as blood.
+# A: General Provisions
+- Test article: the product studied (Drug A)
+- Control article: used for comparison
+- Test system: the animal, plant or microbe (here, the rats)
+- Sponsor: starts and supports the study
+- Raw data: original records needed to rebuild the study
+- Specimen: material taken from the test system for examination, such as blood
+> If a contract laboratory does the work, the sponsor must tell it that the study has to follow GLP. FDA may inspect the facility, the records and the specimens. If the laboratory refuses, FDA will not consider the study.
+- Contract laboratory: the sponsor must tell it that the study has to follow GLP
+- Inspection: FDA may inspect facility, records and specimens; if refused, the study is not considered
+> Subpart B is about people. They need the right education, training and experience, and there must be enough of them. A job description and a training summary are kept. Habits are clean, and sick staff are kept away.
+# B: Organization and Personnel
+- Personnel: right education, training and experience; enough in number; job description and training summary kept; clean habits; sick staff kept away
+> Three roles hold a study together. Management appoints and replaces the study director, provides the QAU and the resources, confirms that the articles are tested, and acts on deviations. The study director is the single point of control: the protocol is followed, the data is accurate, problems are recorded, and the data is archived.
+- Management: appoints and replaces the study director, provides QAU and resources, confirms articles are tested, acts on deviations
+- Study director: single point of control; protocol followed, data accurate, problems recorded, data archived
+> The third is the Quality Assurance Unit, the QAU. It keeps the master schedule and copies of the protocols, inspects, writes status reports, reviews the final report, and signs a statement.
+- Quality Assurance Unit: master schedule, protocol copies, inspections, status reports, final report review, signed statement
+> The master schedule shows the test article, test system, type of study, start date, status, sponsor and study director. An inspection record shows the date, the study, the phase inspected, the inspector, the findings, the action taken and the re-inspection date.
+- Master schedule: test article, test system, type of study, start date, status, sponsor, study director
+- Inspection record: date, study, phase inspected, inspector, findings, action taken, re-inspection date
+> And the golden rule: the QAU is independent of the study it checks. A serious problem is told to the study director and to management at once.
+- Golden rule: the QAU is independent of the study it checks; a serious problem goes to the study director and management at once
+
+@u2-04 The US rule: rooms, machines, animals, articles | 2. US FDA GLP, Subparts C to F
+> Subpart C, Facilities. The key word is separation. A suitable size and construction prevent mix-ups and the spread of disease. Animal rooms separate species, projects, quarantine, sick animals and biohazard work.
+# C: Facilities
+- Facilities: suitable size, construction and separation, to prevent mix-ups and spread of disease
+- Animal rooms: separate species, projects, quarantine, sick animals and biohazard work
+> Feed, bedding and supplies are kept apart from the animals, and protected from pests. There are separate areas to receive, mix and store test articles, separate areas for laboratory work, and an archive with limited entry.
+- Feed and bedding: kept apart from animals and protected from pests
+- Separate areas: receipt, mixing and storage of test articles; laboratory work; archive with limited entry
+> Subpart D, Equipment. It is suitable, has enough capacity, and is easy to clean and inspect. Maintenance and calibration follow an SOP. The record shows the date, the work done, whether it was routine, the defect, how and when it was found, and the action taken.
+# D: Equipment
+- Equipment design: suitable, enough capacity, easy to clean and inspect
+- Maintenance record: date, work done, routine or not, defect, how and when found, action taken
+> Subpart E, Operation. SOPs are written, approved by management, and available in the work area. Old versions are kept. There are twelve SOP areas, from animal room preparation and animal care, to observations, laboratory tests, necropsy, specimen collection, histopathology and data handling.
+# E: Testing Facilities Operation
+- SOPs: written, approved by management, available in the work area; old versions kept
+- 12 SOP areas: animal room preparation; animal care; test article handling; observations; laboratory tests; dead or dying animals; necropsy (animal post-mortem); specimen collection; histopathology; data handling; equipment; animal transfer and identification
+> If someone departs from an SOP, the study director authorises it, and it is written in the raw data. A big change to an SOP is authorised by management.
+- SOP deviation: authorised by the study director, written in raw data
+- Big SOP change: authorised by management
+> Every reagent label shows four things: identity, concentration, storage and expiry date. New animals are isolated and checked. They are identified, species and studies are separated, cages are clean, and feed and water are analysed for contaminants.
+- Reagent label: identity, concentration, storage, expiry date
+- Animal care: new animals isolated and checked; identified; species and studies separated; clean cages; feed and water analysed for contaminants
+> Subpart F, Test and Control Articles. Each batch is characterised, which means knowing exactly what is tested: its identity, strength, purity, composition and stability. It is stored properly, without contamination, its identity is kept, and every receipt and issue is recorded.
+# F: Test and Control Articles
+- Characterisation: identity, strength, purity, composition and stability of each batch
+- Handling: proper storage, no contamination, identity kept, every receipt and issue recorded
+> When an article is mixed with feed or liquid, the mixture is tested for uniformity, concentration and stability, and the label shows the earliest expiry. When a study lasts more than 4 weeks, a reserve sample is kept from each batch.
+- Mixture: test uniformity, concentration and stability; label shows the earliest expiry
+- Reserve sample: from each batch when the study lasts more than 4 weeks
+
+@u2-05 The US rule: protocol, report, archive, penalty | 2. US FDA GLP, Subparts G, J and K
+> Subpart G, Protocol and Conduct. The protocol is the written plan, and it is approved before work starts. It gives the title and purpose, the test and control articles, the sponsor and facility, and the test system: number, weight, sex, source, species, strain and age.
+# G: Protocol and Conduct
+- Protocol: title and purpose; articles; sponsor and facility; test system (number, weight, sex, source, species, strain, age)
+> It also gives the design and the control of bias, which is an unfair influence on results. Then the diet, solvents and carriers; the dose, route and frequency; the tests, records and statistics; and the approval date with the study director's signature. A change to the protocol is written, with a reason, and is signed and dated by the study director.
+- Protocol also has: design and control of bias; diet, solvents and carriers; dose, route, frequency; tests, records, statistics; approval date and study director's signature
+- Protocol change: written, with reason, signed and dated by the study director
+> Data entry is direct, prompt, legible, in ink, dated and signed. To correct an entry, do not hide the original. Give the reason, the date and your signature. Each specimen label shows the test system, the study, the nature of the specimen and the date of collection.
+- Data entry: direct, prompt, legible, in ink, dated and signed
+- Correction rule: do not hide the original entry; give reason, date and signature
+- Specimen label: test system, study, nature, date of collection
+> Subpart J, Records and Reports. The final report tells the whole story: facility and dates, objectives, statistics, the articles and their stability, methods, test system, dosage, events affecting the data, the scientists and their signed reports, the analysis and conclusion, the storage place, the QAU statement, and the study director's signature. After that, it is corrected only by a signed and dated amendment.
+# J: Records and Reports
+- Final report: facility and dates; objectives; statistics; article details and stability; methods; test system; dosage; events affecting data; names of scientists; analysis and conclusion; signed scientists' reports; storage place; QAU statement; study director's signature
+- Amendment: the only way to correct the report; signed and dated
+> Then everything goes to the archive. It is orderly and indexed. One named person is in charge, and only authorised people enter.
+- Archive: orderly, indexed, one named person in charge, authorised entry only
+> How long are records kept? Whichever of these periods is shortest. At least 2 years after FDA approves the application; this one does not apply to studies that support permission to start human trials. At least 5 years after the results are submitted to FDA. Or, if the study is not submitted, at least 2 years after it is completed or stopped.
+|! Retention (whichever is shortest) | Period
+| After FDA approves the application | At least 2 years (not for studies supporting an IND or IDE)
+| After results are submitted to FDA | At least 5 years
+| Study not submitted | At least 2 years after completion or stopping
+> Wet specimens, such as blood, urine and faeces, are kept only while their quality allows evaluation. If the laboratory closes, the records go to the sponsor, and FDA is told in writing.
+- Wet specimens: kept only while quality allows evaluation
+- Laboratory closes: records go to the sponsor; FDA told in writing
+> Subpart K is the penalty: disqualification. It excludes the studies of a failed laboratory, until it proves that the data was not affected. Three grounds must all be present. The rules were not followed. The validity of the study was harmed. And milder action, such as a warning, did not work or would not work.
+# K: Disqualification
+- Purpose: exclude studies of a failed laboratory until it proves the data was not affected
+- 3 grounds, all present: rules not followed; validity of the study harmed; milder action did not or would not work
+> The steps are clear. A violation, a written notice, and a chance of a hearing. Then the final order: disqualified, or case closed. Applications that used its data are re-examined, and invalid data is removed. There is a public notice. After corrective action, once FDA is satisfied, comes reinstatement: the laboratory is allowed to work again.
+* Violation → written notice → chance of a hearing → final order (disqualified, or case closed) → applications re-examined, invalid data removed → public notice → corrective action → FDA satisfied → reinstatement
+> The effect is heavy: past and future studies may be rejected. If a sponsor stops using a laboratory, FDA is told in writing within 15 working days. An example: the weights of ten rats in the Drug A report do not match the raw data. That study may be rejected, and repeated, serious failure can lead to disqualification.
+- Effect: past and future studies of the laboratory may be rejected
+- Sponsor stops using a laboratory: FDA told in writing within 15 working days
+- Why it matters: fixes responsibility at every step; any study can be rebuilt from its records
+- If not followed: Form 483, warning letter, study rejected, laboratory disqualified
+
+@u2-06 The inspector is at the door | 3. Controlling the GLP inspection process
+> Someone is at the door. It is an FDA inspector. Controlling an inspection means managing it in a planned, honest and smooth way, before, during and after the visit. FDA wants to verify the quality and integrity of the data. The laboratory wants no surprises, correct answers and quick correction.
+- Meaning: managing an inspection in a planned, honest and smooth way before, during and after the visit
+- FDA's purpose: verify quality and integrity of data
+- Laboratory's purpose: no surprises, correct answers, quick correction
+> There are two types. A surveillance inspection is routine, about every 2 years. A directed inspection has a reason: a critical study in a pending application, doubtful data, a complaint, or a re-inspection after serious findings. Commercial laboratories are normally inspected without notice.
+- Surveillance: routine; about every 2 years
+- Directed: critical study in a pending application, doubtful data, complaint, or re-inspection after serious findings
+- Notice: commercial laboratories are normally inspected without notice
+> Before the visit, the laboratory gets ready. It has an inspection SOP, a team and escorts. It has done a mock audit, which is a practice inspection. SOPs are updated, the facility is clean, records, training files and the master schedule are ready, and old findings are closed.
+- Before: inspection SOP, team and escorts; mock audit; SOPs updated, facility clean; records, training files and master schedule ready; old findings closed
+> Three people work as a team. The host leads. The document runner brings the records. The note-taker writes everything.
+- Host: leads
+- Document runner: brings records
+- Note-taker: writes everything
+> The inspector gives a Form 482, the notice of inspection. During the visit, check the identity, hold the opening meeting, and always escort the inspector. Give what is asked, truthfully. Log every request, copy and sample, and hold a daily wrap-up. Never guess, never hide, never argue, and never change a record during an inspection.
+- Form 482: notice of inspection
+- During: check identity; opening meeting; escort always; give what is asked, truthfully; log every request, copy and sample; daily wrap-up
+- Never: guess, hide, argue or change a record during inspection
+> FDA first asks for the organisation chart, the floor plan, the master schedule and the SOPs. After the facility tour comes the records review, and the study data audit: raw data is compared with the final report. At least one completed study is audited. For example, the inspector picks the finished Drug A study, and traces one rat's body weight from the report to the notebook. For samples, Form 484 is the receipt.
+- FDA first asks for: organisation chart, floor plan, master schedule, SOPs
+- Study data audit: raw data compared with the final report; at least one completed study is audited
+- Form 484: receipt for samples
+> FDA can see the QAU procedures, but the QAU findings are normally protected. Common findings are: the protocol was not followed, raw data is late or missing, the QAU is weak, SOPs are poor, equipment is not calibrated, and dose mixtures were not tested.
+- QAU findings: normally protected, but FDA can see QAU procedures
+- Common findings: protocol not followed, late or missing raw data, weak QAU, poor SOPs, uncalibrated equipment, untested dose mixtures
+> At the exit meeting, understand each observation, and correct factual errors politely. If problems are found, there is a Form 483. After the visit: debrief, find the root cause, and plan the CAPA with an owner and a date. Send a written reply within 15 business days, check effectiveness, and update the SOPs.
+- Closing: understand each observation; correct factual errors politely
+- Form 483: given if problems are found
+- After: debrief; root cause; CAPA with owner and date; written reply within 15 business days; check effectiveness; update SOPs
+> Then comes the Establishment Inspection Report, and a classification. NAI: no action indicated. VAI: voluntary action indicated; problems were found, and the laboratory corrects them. OAI: official action indicated; regulatory action is recommended.
+- Establishment Inspection Report: EIR, followed by the classification
+- NAI: No Action Indicated
+- VAI: Voluntary Action Indicated; the laboratory corrects the problems
+- OAI: Official Action Indicated; regulatory action recommended
+> What can FDA do? A warning letter, re-inspection, a meeting, rejection of studies, disqualification, or court action. A laboratory classed OAI is usually re-inspected within 6 months of its reply to the warning letter. Good control protects the study, and the application built on it. It shows that the quality system works every day, not only on inspection day.
+- Possible FDA actions: warning letter, re-inspection, meeting, rejection of studies, disqualification, court action
+- OAI laboratory: usually re-inspected within 6 months of its reply to the warning letter
+- Why it matters: protects the study and the application built on it; shows the system works every day
+
+@u2-07 Not written means not done | 4. Documentation
+> Rat number 12 is on the balance. It weighs 210 grams. By mistake, someone writes 201. What should they do now? Keep this question in mind.
+* Rat no. 12 weighs 210 g, but the notebook says 201.
+> Documentation means all written and electronic records that show what was planned, what was done and what was found. It gives legal proof, traceability, reconstruction of the study, and evidence for inspection. The rule is short. Not written means not done.
+- Documentation: all written and electronic records that show what was planned, what was done and what was found
+- Purpose: legal proof, traceability, reconstruction of the study, inspection evidence
+- Rule: not written = not done
+> Before the study: SOPs, the protocol, the master schedule and training records. During the study: raw data, instrument printouts, notebooks, calibration logs, animal records, test article receipt and use, and deviations. After the study: the final report, the QAU statement, amendments and the archive index.
+- Before the study: SOPs, protocol, master schedule, training records
+- During the study: raw data, instrument printouts, notebooks, calibration logs, animal records, test article receipt and use, deviations
+- After the study: final report, QAU statement, amendments, archive index
+> Every document has a life. It is prepared, reviewed, approved and issued. It is used, and records are made. These are reviewed, archived and retrieved when needed. When a document is revised, the old version is withdrawn and kept as history.
+* Prepare → review → approve → issue → use and record → review → archive → retrieve
+- Revision: old version withdrawn and kept as history
+> Good data follows ALCOA. Attributable: we know who did it. Legible: we can read it. Contemporaneous: written at the time of the work. Original. And accurate. ALCOA plus adds complete, consistent, enduring and available.
+- ALCOA: Attributable, Legible, Contemporaneous, Original, Accurate
+- ALCOA+: adds Complete, Consistent, Enduring, Available
+> A good record is traceable, reviewed, version-controlled, protected and backed up. Entries are in ink, at the time of work, with no overwriting. Changes are signed and dated, with a reason. And only the current version is in use.
+- Good record: traceable, reviewed, version-controlled, protected, backed up
+- Conditions: entries in ink at the time of work; no overwriting; changes signed, dated and with a reason; current version only in use
+> Now, back to rat 12. Cross the wrong entry with one line, so that it is still readable. Write the correct value. Then add the reason, the date and your signature. Nothing is hidden.
+- Correction: one line through the wrong entry (still readable), correct value, reason, date and signature
+> Electronic records need a validated system, a personal login, an audit trail and a backup. The person who entered the data is always identified.
+- Electronic records: validated system, personal login, audit trail, backup; the person who entered the data is identified
+> A QC laboratory keeps its own set: specifications, test procedures, certificates of analysis, the sample register, the reference standard register, calibration, validation and training records, reagent and instrument logs, and retained samples.
+- QC laboratory records: specifications, test procedures, certificate of analysis, sample register, reference standard register, calibration, validation, training, reagent and instrument logs, retained samples
+> Why is this so important? Without complete records, even a correctly done study is not acceptable. Records let a regulator check the study years later. If they fail, there is a data integrity finding, the study is rejected, and people suspect fraud.
+- Why it matters: without complete records even a correct study is not acceptable; a regulator can check it years later
+- If not followed: data integrity finding, study rejected, suspicion of fraud
+
+@u2-08 The laboratory quality audit | 5. Laboratory quality audit
+> An audit is a systematic and independent examination. It decides whether quality activities and results follow the planned arrangements, and whether these are effective and suitable. It gives management independent proof that laboratory results can be trusted.
+- Audit: a systematic and independent examination to decide whether quality activities and results follow planned arrangements, and whether these are effective and suitable
+- Purpose: independent proof for management that laboratory results can be trusted
+- Guides: US GLP rule (QAU inspections); OECD GLP quality assurance guidance; ISO 19011 (how to audit); ISO/IEC 17025 (internal audits)
+> Who does the audit? First party: the laboratory audits itself. Second party: a customer audits its supplier or contract laboratory. Third party: an independent body or a regulator.
+- First party: internal; the laboratory audits itself
+- Second party: a customer audits its supplier or contract laboratory
+- Third party: an independent body or regulator
+> What is audited? A system audit looks at the whole quality system. A process audit checks one process against its procedure. A product audit checks a finished item against its specification.
+- System audit: the whole quality system
+- Process audit: one process against its procedure
+- Product audit: a finished item against its specification
+> Under GLP, the QAU does three kinds. Study-based: the critical phases of one study. Facility-based: the archive, training, equipment and animal rooms. Process-based: repeated routine work. For example, the QAU watches the dosing of Drug A on day 7, and compares the dose given with the protocol.
+- Study-based: critical phases of one study
+- Facility-based: archive, training, equipment, animal rooms
+- Process-based: repeated routine work
+> The audit follows a path. Plan the scope, the team and the agenda. Study the documents, and make a checklist. Hold an opening meeting. Observe, interview and check records. Grade the findings: critical, major or minor. Hold a closing meeting. Then report, CAPA, follow-up and close.
+* Plan → study documents → checklist → opening meeting → observe, interview, check records → findings (critical / major / minor) → closing meeting → report → CAPA → follow-up → close
+> An internal audit keeps the system working, checks SOP compliance, keeps sites consistent, and corrects problems before an FDA inspection. An external audit builds confidence in the partner, confirms that requirements are understood, and reduces the risk of failure.
+- Internal audit: keeps the system working, checks SOP compliance, keeps sites consistent, corrects problems before an FDA inspection
+- External audit: builds confidence in the partner, confirms requirements are understood, reduces risk of failure
+> There are two audit strategies. A strategic risk audit looks at risks from the company goals. A strategy process audit looks at how the strategy is managed.
+- Strategic risk audit: risks from company goals
+- Strategy process audit: how the strategy is managed
+> The auditor is trained and independent of the area, and findings are based on evidence, not opinion. QAU inspection dates and findings support the signed statement in the final report. Errors are found while the study can still be corrected. Without audits, the report has no valid QA statement, errors are repeated, and inspectors find them.
+- Conditions: auditor is trained and independent of the area; findings based on evidence, not opinion
+- Why it matters: supports the signed statement in the final report; errors found while the study can still be corrected
+- If not done: report without valid QA statement, repeated errors, inspection findings
+
+@u2-09 What an audit should achieve | 6. Goals of laboratory quality audit
+> A good audit does more than find faults. It moves the laboratory from finding faults to preventing them. Let us climb through its eight goals.
+- Goals: the results that an audit should achieve; from finding faults to preventing them
+> Compliance: activities and documents are compared with GLP, the protocol and the SOPs. Competence, the key objective: staff, methods and equipment are shown to be suitable. Data integrity: the report is compared with raw data. Timely reporting: the dates of testing and reporting are checked.
+- Compliance: activities and documents compared with GLP, protocol and SOPs
+- Competence: the key objective; staff, methods and equipment shown to be suitable
+- Data integrity: report compared with raw data
+- Timely reporting: dates of testing and reporting checked
+> Training and proficiency: training files and proficiency test results are reviewed. Early correction: weak points are corrected before a regulator finds them. Continual improvement: CAPA and trends are followed. And confidence: management, sponsor and customer can trust the results.
+- Training and proficiency: training files and proficiency test results reviewed
+- Early correction: weak points corrected before a regulator finds them
+- Continual improvement: CAPA and trends followed
+- Confidence: management, sponsor and customer can trust the results
+> It works like a loop that climbs. Set a goal. Audit against it. Find the gap. Do the CAPA. Check the result. And set a higher goal. Goals must be written, measurable and reviewed by management.
+* Set goal → audit against it → find the gap → CAPA → check result → set a higher goal
+- Condition: goals must be written, measurable and reviewed by management
+> An example. The goal is: no late raw data entry. The first audit finds six late entries. The next audit finds none.
+- Example: goal "no late raw data entry"; first audit finds 6 late entries, the next finds none
+> This keeps the laboratory ready for inspection all the time, and gives proof of improvement. If goals are not met, the same mistakes return, and regulators lose trust.
+- Why it matters: always ready for inspection; proof of improvement
+- If not met: same mistakes return and regulators lose trust
+
+@u2-10 The auditor's toolbox | 7. Audit tools
+> Open the auditor's toolbox. Audit tools are the methods and documents an auditor uses to collect evidence, so that audits are complete, fair and repeatable. There are three main tools: observation, working knowledge and audit documents. And three sources of information: personnel, documents, and observation of testing.
+- Audit tools: methods and documents used to collect evidence, for complete, fair and repeatable audits
+- 3 main tools: observation, working knowledge, audit documents
+- 3 sources of information: personnel, documents, observation of testing
+> Observation: watch the analyst, and compare with the written procedure. Working knowledge: a chemist audits chemistry, and a microbiologist audits microbiology. Audit documents: the agenda, checklist, notes and earlier reports. And the master schedule shows which study to audit, and when.
+- Observation: watch the analyst; compare with the written procedure
+- Working knowledge: the auditor knows the technique (chemist audits chemistry, microbiologist audits microbiology)
+- Audit documents: agenda, checklist, notes, earlier reports
+- Master schedule: which study to audit and when
+> An interview shows whether staff understand the procedure. A flowchart shows each step of a process, and where it can fail. A sampling plan decides how many records to check. And an audit trail review finds electronic data that was changed or deleted.
+- Interview: whether staff understand the procedure
+- Flowchart: each step of a process and where it can fail
+- Sampling plan: how many records to check
+- Audit trail review: finds changed or deleted electronic data
+> Trace-back follows a result from the report to the raw data. Let us trace a liver result. The report. The pathologist's sheet. The slide. The specimen label. And finally, the rat number.
+- Trace-back: report → pathologist's sheet → slide → specimen label → rat number
+> To find the root cause, the real reason, use a fishbone diagram and the 5 whys. A Pareto chart and a trend chart show frequent and repeated problems. And the CAPA tracker shows the owner, the deadline and the closure.
+- Fishbone, 5 Whys: find the root cause (the real reason)
+- Pareto chart, trend chart: frequent and repeated problems
+- CAPA tracker: owner, deadline and closure
+> Use them in order. Choose tools by risk, collect evidence, compare with the requirement, grade the finding, find the root cause, and do the CAPA. A checklist guides the auditor, but it does not replace judgement.
+* Choose tools by risk → collect evidence → compare with requirement → grade the finding → root cause → CAPA
+- Condition: a checklist guides the auditor but does not replace judgement
+> Findings backed by evidence are accepted by staff and regulators. FDA inspectors use the same tools, so they prepare the laboratory too. If they are not used well, serious gaps are missed.
+- Why it matters: evidence-backed findings are accepted by staff and regulators; FDA inspectors use the same tools
+- If not used well: serious gaps are missed
+
+@u2-11 The future of GLP | 8. Future of GLP regulations
+> GLP is changing, with new science, digital data and fewer animal tests. The aim is better prediction of human safety, fewer animals, and faster, stronger data.
+- Purpose: better human safety prediction, fewer animals, faster and stronger data
+> There are seven directions. Technology: artificial intelligence, automation, electronic data and validated computer systems. Alternative methods: organ-on-chip, organoids, cell tests and computer models. Harmonisation: through OECD MAD, one study is accepted in many countries.
+# 7 directions
+- Technology: AI, automation, electronic data, validated computer systems
+- Alternative methods: organ-on-chip, organoids, cell tests, computer models
+- Harmonisation: OECD MAD, one study accepted in many countries
+> A risk-based approach: more checking where patient risk is higher. New products: gene therapy, cell therapy and nanomedicine. Transparency: data shared in standard electronic form. And continual improvement: audit trends and CAPA improve the system.
+- Risk-based: more checking where patient risk is higher
+- New products: gene therapy, cell therapy, nanomedicine
+- Transparency: data shared in standard electronic form
+- Continual improvement: audit trends and CAPA used to improve the system
+> Now the road in the USA. In 2016, a rule called the GLP Quality System was proposed. It was never finalised. In December 2022, the Modernization Act 2.0 removed the old mandate for animal testing.
+|! Date | Latest position in the USA
+| 2016 | "GLP Quality System" proposed; never finalised
+| Dec 2022 | Modernization Act 2.0 removes the old animal-testing mandate
+| Apr 2025 | FDA roadmap to reduce animal testing through NAMs
+| Mar 2026 | Draft guidance on validating NAMs
+| Sep 2026 | Direct final rule replaces "animal" with "nonclinical" in drug rules
+> In April 2025, FDA gave a roadmap to reduce animal testing through NAMs, new approach methodologies: modern tests that can replace or reduce animal use. In March 2026 came a draft guidance on validating NAMs. And in September 2026, a direct final rule replaced the word animal with nonclinical in the drug rules.
+- NAMs: new approach methodologies, modern tests that can replace or reduce animal use
+> Be careful here. The present GLP rule still applies. Animal studies are still allowed. The nonclinical rule is planned for 4 February 2027, unless serious objections were received, and it does not change the GLP rule itself. The Modernization Act 3.0 was still a bill in November 2026. And FDA plans to withdraw the 2016 proposal, and to propose a new quality system rule.
+- Still true: the present GLP rule applies, and animal studies are allowed
+- "Nonclinical" rule: planned for 4 February 2027 unless serious objections were received; does not change the GLP rule itself
+- Modernization Act 3.0: still a bill in November 2026
+- FDA plan: withdraw the 2016 proposal and propose a new quality system rule
+> Remember the three Rs: replacement, reduction and refinement. For example, part of Drug A's liver safety could be studied on a liver chip, but the record keeping would still follow GLP principles.
+- 3Rs: Replacement, Reduction, Refinement
+- Liver chip: could study part of Drug A's liver safety; records still follow GLP principles
+> So GLP moves from study-by-study checking to a risk-based quality system. Laboratories need skills in validation, data integrity and new methods. A laboratory that does not adapt will face outdated studies, data questions and slower approval.
+- Why it matters: from study-by-study checking to a risk-based quality system; skills needed in validation, data integrity and new methods
+- If not adapted: outdated studies, data questions, slower approval
+
+@u2-12 ISO standards beside GLP | 9. Relevant ISO standards
+> ISO standards are international and voluntary. They show the technical competence and good management of a laboratory, and they are used for accreditation, a formal proof of competence. They ask for competent staff, valid methods, traceable calibration, proficiency testing and impartial results.
+- ISO standards: international, voluntary; show technical competence and good management; used for accreditation (formal proof of competence)
+- Purpose: competent staff, valid methods, traceable calibration, proficiency testing, impartial results
+> Seven standards to know. ISO 17025 is for testing and calibration laboratories. ISO 15189 is for medical laboratories. ISO 17043 is for proficiency testing providers. ISO 17034 is for reference material producers.
+|! Standard | Subject
+| ISO/IEC 17025:2017 | Testing and calibration laboratories
+| ISO 15189:2022 | Medical laboratories
+| ISO/IEC 17043:2023 | Proficiency testing providers
+| ISO 17034 | Reference material producers
+| ISO 20387:2018 | Biobanking
+| ISO 9001:2026 | General quality management system
+| ISO 10993 series | Biological evaluation of medical devices
+> ISO 20387 is for biobanking. ISO 9001 is the general quality management system. And the ISO 10993 series is for the biological evaluation of medical devices.
+- ISO 17025: testing and calibration laboratories
+- ISO 15189: medical laboratories
+- ISO 17043: proficiency testing providers
+- ISO 17034: reference material producers
+- ISO 20387: biobanking
+- ISO 9001: general quality management system
+- ISO 10993: biological evaluation of medical devices
+> Inside ISO 17025 there are five clauses of requirements. General, which means impartiality and confidentiality. Structural. Resource. Process. And management system.
+- ISO/IEC 17025 clauses: general (impartiality, confidentiality); structural; resource; process; management system
+> Now compare. GLP gives a trustworthy safety study. ISO 17025 gives a technically competent test. GLP follows each study, from start to archive. ISO 17025 looks at each test method. GLP is a legal requirement in the US. ISO accreditation is voluntary. The key person in GLP is the study director; in ISO, the technical staff. GLP is checked by FDA, and in India by NGCMA. ISO is checked by an accreditation body, in India NABL.
+|! Point | GLP | ISO/IEC 17025
+| Purpose | Trustworthy safety study | Technically competent test
+| Focus | Each study, start to archive | Each test method
+| Status | Legal requirement (US) | Voluntary accreditation
+| Key person | Study director | Technical staff
+| Checked by | FDA; in India NGCMA | Accreditation body; in India NABL
+> They work together. The balance used for Drug A is calibrated by an ISO 17025 laboratory. The rat study itself follows GLP. So ISO accreditation supports GLP, but it does not replace it.
+- Together: valid test method (ISO 17025) → controlled safety study (GLP) → trusted data
+- Condition: ISO accreditation supports GLP but does not replace it
+> Some numbers are easy to mix up. ISO 22367 is risk management in medical laboratories. Hepatitis A virus testing is ISO 15216. ISO 15194 is reference materials, and IVD labelling is ISO 18113. With accreditation, test reports are accepted more easily between countries. Without it, results may be questioned, and testing repeated.
+- Do not mix up: ISO 22367 risk management in medical laboratories; ISO 15216 hepatitis A virus testing; ISO 15194 reference materials; ISO 18113 IVD labelling; ISO 15189 is now the 2022 edition
+- Why it matters: accredited test reports are accepted more easily between countries; a strong technical base for GLP
+- If absent: results may be questioned and testing repeated
+
+@u2-13 India: two different doors | 10. QCI and GLP in India
+> In India there are two doors that look alike. The first is the Quality Council of India, QCI. It is an autonomous body, set up in 1997 by the Government of India with industry: ASSOCHAM, CII and FICCI. It works under DPIIT, in the Ministry of Commerce and Industry. Its purpose is national accreditation, and the promotion of quality.
+- QCI: Quality Council of India; autonomous body set up in 1997 by the Government of India with industry (ASSOCHAM, CII, FICCI), under DPIIT, Ministry of Commerce and Industry
+- Purpose: national accreditation and promotion of quality
+> QCI has five boards. NABL is for testing, calibration and medical laboratories. NABH is for hospitals and healthcare providers. NABCB is for certification bodies, and inspection bodies too. NABET is for education and training. And NBQP is for quality promotion.
+- NABL: testing, calibration and medical laboratories (ISO/IEC 17025, ISO 15189, ISO/IEC 17043, ISO 17034)
+- NABH: hospitals and healthcare providers
+- NABCB: certification bodies; also inspection bodies
+- NABET: education and training
+- NBQP: quality promotion
+> The path to NABL accreditation: apply, document review, a pre-assessment if needed, then the on-site assessment. Correct the non-conformities. Then the accreditation decision, the certificate, surveillance and renewal.
+- NABL path: apply → document review → pre-assessment (if needed) → on-site assessment → correct non-conformities → decision → certificate → surveillance → renewal
+> The second door is NGCMA, the National GLP Compliance Monitoring Authority. It works under the Department of Science and Technology, and its basis is the OECD Principles of GLP.
+- NGCMA: National GLP Compliance Monitoring Authority, under the Department of Science and Technology; basis: OECD Principles of GLP
+> Its path is different. An online application with a fee, a document check, and an inspection team. Then the pre-inspection, the final inspection, and an action taken report. The Technical Committee recommends, and the Chairman of the GLP Authority decides. The certificate is for 3 years, with surveillance at about 18 months, and then re-certification.
+- NGCMA path: online application + fee → document check → inspection team → pre-inspection → final inspection → action taken report → Technical Committee recommends → Chairman, GLP Authority decides → certificate for 3 years → surveillance at about 18 months → re-certification
+> It covers pharmaceuticals, agrochemicals, cosmetics, food and feed additives, industrial chemicals, and medical devices for biocompatibility only. Certification is voluntary. The action taken report is due within 45 days of the inspection, or 6 months after a pre-inspection.
+- Products covered: pharmaceuticals, agrochemicals, cosmetics, food and feed additives, industrial chemicals, medical devices (biocompatibility only)
+- Conditions: voluntary; action taken report within 45 days of inspection (6 months after a pre-inspection)
+> Here is the exam trap. QCI and NABL give accreditation. GLP certification comes from NGCMA, not from QCI. So a laboratory in Gujarat needs NABL accreditation for routine drug testing, and an NGCMA certificate for the 28-day rat study of Drug A.
+- Exam trap: QCI/NABL gives accreditation; GLP certification comes from NGCMA, not from QCI
+> The gain is real. Indian GLP data is accepted in OECD countries without repeating studies, and this supports export and contract research in India. Without it, foreign regulators may reject the study, or ask for repetition.
+- Why it matters: Indian GLP data accepted in OECD countries without repeating studies; supports export and contract research
+- If absent: foreign regulators may reject the study or ask for repetition

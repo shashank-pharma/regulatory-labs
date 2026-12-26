@@ -1,0 +1,61 @@
+/* Design tokens. Every colour, size and gap in the app comes from here. No loose hex values in other files. */
+:root {
+  /* Canvas and surfaces */
+  --cream: #D0FFCE;        /* mint: page background. The name is older than the colour */
+  --tea: #CBEFB6;          /* round pictures and number shapes. 1.1:1 beside mint, so never the only sign of a button or field */
+  --paper: #FFFFFF;        /* cards, panels, navigation */
+  --ink: #3D2B3D;          /* midnight violet: text, second button, contrast cards, footer. 11.7:1 on mint, 13.0:1 on paper */
+  --soft: #635D5C;         /* charcoal: secondary text. 5.8:1 on mint, 5.1:1 on tea, 6.5:1 on paper */
+  --line: #DDDFEC;         /* lines inside a table */
+  --wash: #F1F2F8;         /* a row or tab under the pointer, and the answer box of a task */
+
+  /* One action colour, deep crimson. White text on it is 8.1:1. Never put it directly on violet or charcoal (1.6:1, 1.3:1) */
+  --action: #9B1D20;
+  --action-hover: #7F1518;
+  --coral: #9B1D20;        /* the one large panel. White text. The name is older than the colour */
+
+  /* Unit colours, only inside the films. Text is ink, except unit 3 */
+  --u1: #62C4EE;  --u1-tint: #D9F0FC;
+  --u2: #B9A6F6;  --u2-tint: #EAE4FF;
+  --u3: #23296B;  --u3-tint: #E0E4FF;   /* white text */
+  --u4: #FF9E7A;  --u4-tint: #FFE6DB;
+  --u5: #3EC3B2;  --u5-tint: #D5F4EF;
+
+  --ok: #0B7A43;  --bad: #B4232A;       /* always with a word or icon, never colour alone */
+
+  /* Type: Anek Latin, already in the project */
+  --font: "Anek Latin", system-ui, sans-serif;
+  --w-body: 440; --w-bold: 660; --w-head: 800;  /* three weights and no others */
+  --t-hero: clamp(40px, 6.4vw, 88px);
+  --t-h2: clamp(30px, 3.6vw, 52px);
+  --t-h3: clamp(21px, 1.8vw, 28px);
+  --t-body: 17px;
+  --t-small: 15px;         /* smallest size allowed */
+
+  /* Space */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s6: 24px; --s8: 32px; --s12: 48px; --s16: 64px; --s24: 96px;
+
+  /* Corners: bigger object, bigger corner */
+  --r-control: 999px;      /* buttons, switch, navigation bar: a capsule */
+  --r-card: 28px;
+  --r-panel: 44px;
+  --r-inner: 16px;
+
+  --edge: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
+  --hit: 48px;
+  --page: 1280px;
+  --prose: 65ch;
+  --fast: 160ms;
+  --slow: 320ms;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+/* From 1600 px wide, a smart board: read from the last bench, pressed by a finger. Laptops and phones keep the normal sizes.
+   --t-class is what the class reads. It follows the screen, because a board can report 1920 or 3840 px for the same size:
+   38 px at 1920 is about 33 mm on a 75 inch board, or 10 arc minutes for a capital letter at 8 m */
+@media (min-width: 1600px) { :root { --t-class: 2vw; --t-body: max(20px, 1.25vw); --t-small: max(18px, 1.05vw); --t-h3: max(26px, 1.77vw); --hit: max(72px, 3.75vw); --page: 90vw; } }
+
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.on-dark :focus-visible { outline-color: #FFFFFF; }
+
+@media (prefers-reduced-motion: reduce) { :root { --fast: 0ms; --slow: 0ms; } }

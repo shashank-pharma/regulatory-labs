@@ -1,0 +1,557 @@
+{
+"v": "b18ee208f3d3a2a1",
+"app": {
+"LICENSE-CONTENT.txt": [
+"ab9cece14b0fe89e",
+1122
+],
+"LICENSE.txt": [
+"a25176acdb61607e",
+1071
+],
+"catalog.json": [
+"432b825507acea8e",
+831
+],
+"config.js": [
+"59ed9e7b958e727b",
+370
+],
+"icons/apple-180.png": [
+"8bbc605d8c5b9405",
+3876
+],
+"icons/icon-192.png": [
+"159dd0d667d603d4",
+5296
+],
+"icons/icon-512.png": [
+"356eda221d9d8b07",
+17086
+],
+"icons/maskable-512.png": [
+"9fdf5b62987073dd",
+9650
+],
+"index.html": [
+"9e57e588ab000596",
+11001
+],
+"manifest.webmanifest": [
+"1d906a840fabb174",
+532
+],
+"player/audio/hush.mp3": [
+"d240502cb9491a6a",
+1797
+],
+"player/css/app.css": [
+"81c7828cdc0bf33f",
+19261
+],
+"player/css/pages.css": [
+"cb27b523a7f87524",
+18589
+],
+"player/css/tokens.css": [
+"f135e961120f910a",
+3058
+],
+"player/fonts/anek-LICENSE.txt": [
+"bbb7ff2609b44e37",
+4375
+],
+"player/fonts/anek.woff2": [
+"37b52178d8585025",
+103760
+],
+"player/js/cloud.js": [
+"cf4ed3c42161546a",
+1534
+],
+"player/js/dom.js": [
+"d84e9e6d141e35ef",
+509
+],
+"player/js/engine.js": [
+"4439c32cb427c753",
+19344
+],
+"player/js/games.js": [
+"1d712969b6aaf86b",
+4415
+],
+"player/js/hub.js": [
+"e5373bccbe75e8a9",
+563
+],
+"player/js/install.js": [
+"99fe8b909c7ddd17",
+4281
+],
+"player/js/lay.js": [
+"4b631c1b23215bc7",
+2367
+],
+"player/js/offline.js": [
+"1e1cafc91a9bf4de",
+7936
+],
+"player/js/pages.js": [
+"39f7264d6149ffc2",
+5112
+],
+"player/js/player.js": [
+"654c5e2a98f5370e",
+35904
+],
+"player/js/props.js": [
+"fa587d02b8a6c678",
+58524
+],
+"player/js/vendor/RoomEnvironment.js": [
+"85869bdd22f7cf0b",
+3606
+],
+"player/js/vendor/RoundedBoxGeometry.js": [
+"d20aeaf7077c459a",
+4625
+],
+"player/js/vendor/three-LICENSE.txt": [
+"4c40a1ef62450b85",
+1081
+],
+"player/js/vendor/three.core.min.js": [
+"85c74c0fe8f35a34",
+366322
+],
+"player/js/vendor/three.module.min.js": [
+"7700815c10cddde7",
+339437
+],
+"player/js/videos.js": [
+"9d514acca7064045",
+2438
+]
+},
+"subjects": {
+"mra101t": {
+"content/sem1/mra101t/audio/u1-01.mp3": [
+"3e324d8a45cd67c6",
+502437
+],
+"content/sem1/mra101t/audio/u1-02.mp3": [
+"c0d84ca18a89fe24",
+380517
+],
+"content/sem1/mra101t/audio/u1-03.mp3": [
+"a361b2183213e429",
+589317
+],
+"content/sem1/mra101t/audio/u1-04.mp3": [
+"28d2c3754d07b52f",
+538077
+],
+"content/sem1/mra101t/audio/u1-05.mp3": [
+"f3f34cfc309cfd88",
+570117
+],
+"content/sem1/mra101t/audio/u1-06.mp3": [
+"398d4ea76669448f",
+1091757
+],
+"content/sem1/mra101t/audio/u1-07.mp3": [
+"dcde5c2a5d263688",
+877077
+],
+"content/sem1/mra101t/audio/u1-08.mp3": [
+"54557346769fcaa5",
+564957
+],
+"content/sem1/mra101t/audio/u1-09.mp3": [
+"0bc7dc432626c023",
+638277
+],
+"content/sem1/mra101t/audio/u1-10.mp3": [
+"3d0792c878b5fbcf",
+647277
+],
+"content/sem1/mra101t/audio/u1-11.mp3": [
+"8fb9a9aaaf13c8a8",
+648357
+],
+"content/sem1/mra101t/audio/u1-12.mp3": [
+"45305ca505821c42",
+467157
+],
+"content/sem1/mra101t/audio/u2-01.mp3": [
+"a37d80baed1796e9",
+729117
+],
+"content/sem1/mra101t/audio/u2-02.mp3": [
+"a43488da051551c9",
+525117
+],
+"content/sem1/mra101t/audio/u2-03.mp3": [
+"2c457b62b3419f32",
+947277
+],
+"content/sem1/mra101t/audio/u2-04.mp3": [
+"8d6f247030426fc5",
+677037
+],
+"content/sem1/mra101t/audio/u2-05.mp3": [
+"51d9251d4a287447",
+996597
+],
+"content/sem1/mra101t/audio/u2-06.mp3": [
+"1a16ed3fd822b44c",
+1021557
+],
+"content/sem1/mra101t/audio/u2-07.mp3": [
+"9153cc70aaa7c1c7",
+758757
+],
+"content/sem1/mra101t/audio/u2-08.mp3": [
+"0cfa87d4e1052087",
+669477
+],
+"content/sem1/mra101t/audio/u2-09.mp3": [
+"93cc5cbd1b8dcee9",
+406197
+],
+"content/sem1/mra101t/audio/u2-10.mp3": [
+"fb66bbca3fbc3f7d",
+559197
+],
+"content/sem1/mra101t/audio/u2-11.mp3": [
+"2ffb7e10ca27b385",
+772797
+],
+"content/sem1/mra101t/audio/u2-12.mp3": [
+"56634b397627c82c",
+802197
+],
+"content/sem1/mra101t/audio/u2-13.mp3": [
+"02cce1f13cfcffb0",
+804957
+],
+"content/sem1/mra101t/audio/u3-01.mp3": [
+"498a7bcef4dc59cd",
+381237
+],
+"content/sem1/mra101t/audio/u3-02.mp3": [
+"7bb077607c872fca",
+257157
+],
+"content/sem1/mra101t/audio/u3-03.mp3": [
+"192ef42e6e2a731c",
+509997
+],
+"content/sem1/mra101t/audio/u3-04.mp3": [
+"4a804df2a8ecdd5a",
+325917
+],
+"content/sem1/mra101t/audio/u3-05.mp3": [
+"96a4064d4cfd1f80",
+275877
+],
+"content/sem1/mra101t/audio/u3-06.mp3": [
+"0b97c76365f33b92",
+594957
+],
+"content/sem1/mra101t/audio/u3-07.mp3": [
+"46344717b257c950",
+512877
+],
+"content/sem1/mra101t/audio/u3-08.mp3": [
+"8f530f1662614b82",
+326877
+],
+"content/sem1/mra101t/audio/u3-09.mp3": [
+"e61fc68741b8bfdb",
+407997
+],
+"content/sem1/mra101t/audio/u3-10.mp3": [
+"9f1e2813ec7a0625",
+499077
+],
+"content/sem1/mra101t/audio/u3-11.mp3": [
+"31eb78f580993d41",
+496197
+],
+"content/sem1/mra101t/audio/u4-01.mp3": [
+"a992506a77f58a2f",
+499797
+],
+"content/sem1/mra101t/audio/u4-02.mp3": [
+"bbeac5e9b1aac0d4",
+483957
+],
+"content/sem1/mra101t/audio/u4-03.mp3": [
+"fc291939a662cd11",
+512517
+],
+"content/sem1/mra101t/audio/u4-04.mp3": [
+"a7afb214349a2a90",
+475197
+],
+"content/sem1/mra101t/audio/u4-05.mp3": [
+"333df88fb2516467",
+385197
+],
+"content/sem1/mra101t/audio/u4-06.mp3": [
+"83a33384f28d5eae",
+490317
+],
+"content/sem1/mra101t/audio/u4-07.mp3": [
+"8920b11fc9d078fd",
+665037
+],
+"content/sem1/mra101t/audio/u4-08.mp3": [
+"d060a6a740181c2f",
+555597
+],
+"content/sem1/mra101t/audio/u4-09.mp3": [
+"5acfd21821ccf5c9",
+368277
+],
+"content/sem1/mra101t/audio/u4-10.mp3": [
+"348b2198b4d1cd89",
+491157
+],
+"content/sem1/mra101t/audio/u4-11.mp3": [
+"d1fcb85e9d829562",
+703437
+],
+"content/sem1/mra101t/audio/u4-12.mp3": [
+"3dda9a86c4b2ba97",
+569877
+],
+"content/sem1/mra101t/audio/u4-13.mp3": [
+"3e11f1128be688de",
+903357
+],
+"content/sem1/mra101t/audio/u4-14.mp3": [
+"cc9eff2099b80a0e",
+848037
+],
+"content/sem1/mra101t/audio/u4-15.mp3": [
+"999ab3de9ceac5d6",
+747837
+],
+"content/sem1/mra101t/audio/u4-16.mp3": [
+"4092781af2a5486a",
+655077
+],
+"content/sem1/mra101t/audio/u4-17.mp3": [
+"50c1b16d0a873878",
+680637
+],
+"content/sem1/mra101t/audio/u4-18.mp3": [
+"d31ccb024f326bd1",
+842637
+],
+"content/sem1/mra101t/audio/u4-19.mp3": [
+"a2c76316cef13011",
+540837
+],
+"content/sem1/mra101t/audio/u4-20.mp3": [
+"c7a304f4af64fb7b",
+573357
+],
+"content/sem1/mra101t/audio/u4-21.mp3": [
+"0167b46cc3cd77be",
+518877
+],
+"content/sem1/mra101t/audio/u4-22.mp3": [
+"8617ffb7b70d9836",
+725757
+],
+"content/sem1/mra101t/audio/u4-23.mp3": [
+"de6d46c31e7075d9",
+434997
+],
+"content/sem1/mra101t/audio/u5-01.mp3": [
+"d87dc4635de5ba25",
+441717
+],
+"content/sem1/mra101t/audio/u5-02.mp3": [
+"3ca52f6b3f281960",
+455397
+],
+"content/sem1/mra101t/audio/u5-03.mp3": [
+"36f0b19d762643b0",
+460317
+],
+"content/sem1/mra101t/audio/u5-04.mp3": [
+"06b4b148d567e920",
+169677
+],
+"content/sem1/mra101t/audio/u5-05.mp3": [
+"de8fe31421c68010",
+503997
+],
+"content/sem1/mra101t/audio/u5-06.mp3": [
+"04a2c32d70880536",
+516237
+],
+"content/sem1/mra101t/audio/u5-07.mp3": [
+"3eb21f7754acd220",
+683397
+],
+"content/sem1/mra101t/audio/u5-08.mp3": [
+"902d1f2c8abe15e1",
+520917
+],
+"content/sem1/mra101t/audio/u5-09.mp3": [
+"2f57b320b0ccc0d6",
+598677
+],
+"content/sem1/mra101t/audio/u5-10.mp3": [
+"035b8ae49dc77de4",
+480117
+],
+"content/sem1/mra101t/audio/u5-11.mp3": [
+"6fdc311d93fa73c0",
+435837
+],
+"content/sem1/mra101t/audio/u5-12.mp3": [
+"f449786c0435bbcc",
+677877
+],
+"content/sem1/mra101t/audio/u5-13.mp3": [
+"5adf1c7e2ebf5fa3",
+527757
+],
+"content/sem1/mra101t/audio/u5-14.mp3": [
+"14127b3ba3a155d7",
+416757
+],
+"content/sem1/mra101t/audio/u5-15.mp3": [
+"893a1d0c1b14a70f",
+590757
+],
+"content/sem1/mra101t/audio/u5-16.mp3": [
+"15545613acfeded3",
+697317
+],
+"content/sem1/mra101t/audio/u5-17.mp3": [
+"88ceb1c758b5c8e1",
+532677
+],
+"content/sem1/mra101t/audio/u5-18.mp3": [
+"5d8c56db051e7b26",
+774717
+],
+"content/sem1/mra101t/audio/u5-19.mp3": [
+"4ba432a134d78883",
+598917
+],
+"content/sem1/mra101t/audio/u5-20.mp3": [
+"8360bec066f29803",
+923517
+],
+"content/sem1/mra101t/data/index.json": [
+"6fd7d3d48d90848b",
+7680
+],
+"content/sem1/mra101t/data/u1.json": [
+"6d3674e24791f4fb",
+49394
+],
+"content/sem1/mra101t/data/u2.json": [
+"abadb930a6771998",
+61786
+],
+"content/sem1/mra101t/data/u3.json": [
+"39edb8c066091282",
+29801
+],
+"content/sem1/mra101t/data/u4.json": [
+"060219eae15a784c",
+93038
+],
+"content/sem1/mra101t/data/u5.json": [
+"ad902dc9636755a3",
+71721
+],
+"content/sem1/mra101t/scenes/cards.js": [
+"3392ea066a29fb48",
+2341
+],
+"content/sem1/mra101t/scenes/holds.js": [
+"bc134ae9effd486a",
+3735
+],
+"content/sem1/mra101t/scenes/tasks.js": [
+"7426b7b98c3b7695",
+14421
+],
+"content/sem1/mra101t/scenes/u1.js": [
+"91fc14736405110a",
+42349
+],
+"content/sem1/mra101t/scenes/u2.js": [
+"1843b2b68f587be4",
+53622
+],
+"content/sem1/mra101t/scenes/u3.js": [
+"02af7e031cef1b41",
+24748
+],
+"content/sem1/mra101t/scenes/u4.js": [
+"20183c084abc9630",
+70686
+],
+"content/sem1/mra101t/scenes/u5.js": [
+"709e5507134fb520",
+68811
+],
+"content/sem1/mra101t/scenes/worlds.js": [
+"fb3a3e1f7904f722",
+1203
+],
+"content/sem1/mra101t/stills/task.webp": [
+"df537bd1997d0585",
+30882
+],
+"content/sem1/mra101t/stills/teach.webp": [
+"6ad98a3a56312e93",
+26408
+],
+"content/sem1/mra101t/stills/turn.webp": [
+"fae8fc5a168733d5",
+34676
+],
+"content/sem1/mra101t/stills/u1.webp": [
+"e78e7a16608a048f",
+12200
+],
+"content/sem1/mra101t/stills/u2.webp": [
+"88c3095925533c1c",
+11208
+],
+"content/sem1/mra101t/stills/u3.webp": [
+"0ef0b605e26a7afa",
+12632
+],
+"content/sem1/mra101t/stills/u4.webp": [
+"e0e8d814f040086d",
+10668
+],
+"content/sem1/mra101t/stills/u5.webp": [
+"c0a05aa2443d17aa",
+14406
+],
+"content/sem1/mra101t/stills/watch.webp": [
+"ea83beb8a9c5850f",
+12710
+],
+"content/sem1/mra101t/subject.json": [
+"aa2fbb81f00e6e65",
+942
+]
+}
+}
+}
