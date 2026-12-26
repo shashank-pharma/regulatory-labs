@@ -2,6 +2,8 @@
 
 **3D films for Regulatory Affairs**
 
+Open it here: **<https://shashank-pharma.github.io/regulatory-labs/>**
+
 A free website for M.Pharm Regulatory Affairs. Each chapter is a short 3D film with voice, captions and key points. You can stop it, turn the objects, tap them and do small hands-on tasks.
 
 There is one subject now: **MRA 101T, Good Regulatory Practice**, Semester 1. It has 5 units, 79 chapters and 17 tasks, about 2 h 35 min.
@@ -10,7 +12,7 @@ There is one subject now: **MRA 101T, Good Regulatory Practice**, Semester 1. It
 
 ## How to use it
 
-- Open the site, choose a unit and press Play. There is no login, no payment, no advertising and no tracking. Your place is kept only in your own browser.
+- Open [the site](https://shashank-pharma.github.io/regulatory-labs/), choose a unit and press Play. There is no login, no payment, no advertising and no tracking. Your place is kept only in your own browser.
 - **At home:** press "Save for offline" on the subject page to watch without internet. It needs about 50 MB.
 - **In class:** open the same site on the smart board. Turn on "Stop at each point" and the film waits after every point.
 - **As an app:** see "Get the app" on the home page. Installing and saving for offline are two separate steps.
