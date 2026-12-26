@@ -108,7 +108,7 @@ function deselect(go) { if (!st?.sel) return; st.sel = null; st.free = false; st
 
 /* ---------- key points ---------- */
 function board(c) {
-  const box = $('#points'), out = [el('p', 'src', `In your notes: ${c.n}`)]; groups = c.beats.map(() => []); shown = -1; let table = null;
+  const box = $('#points'), out = [el('p', 'src', `Topic: ${c.n.replace(/^\d+\.\s*/, '')}`)]; groups = c.beats.map(() => []); shown = -1; let table = null;
   c.beats.forEach((b, i) => {
     let g = null, ul = null; const sect = () => { if (!g) { g = el('section', 'bt'); g.dataset.i = i; groups[i].push(g); out.push(g); } return g; };
     (b.b || []).forEach(q => {
