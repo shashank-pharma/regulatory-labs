@@ -122,8 +122,11 @@ main > .inside { width: min(100% - 32px, var(--page)); margin: 0 auto calc(var(-
 .off progress { appearance: none; width: 100%; height: 12px; margin-top: var(--s2); border: 0; border-radius: 6px; background: var(--wash); overflow: hidden; } .off progress::-webkit-progress-bar { background: var(--wash); } .off progress::-webkit-progress-value { background: var(--ink); } .off progress::-moz-progress-bar { background: var(--ink); }
 .btn.line { background: none; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); } .btn.line:hover { background: var(--wash); }
 #offline { margin-bottom: var(--s6); }
-#newer { width: min(100% - 32px, max(860px, 45vw)); margin: var(--s4) auto 0; border: 3px solid var(--ink); }
+/* A strip over the full width that takes its own place above the header and then stays at the top edge. It pushes the page down, so it never lies on it */
+#newer { position: sticky; top: 0; z-index: 8; gap: var(--s3) var(--s8); padding: var(--s3) max(var(--s4), (100% - var(--page)) / 2); border: 0; border-bottom: 3px solid var(--ink); border-radius: 0; }
+:root:has(#newer:not([hidden])) { overflow-anchor: none; }
 @media (min-width: 768px) { .off { grid-template-columns: minmax(0, 1fr) auto; } .off-b { justify-content: flex-end; } }
+@media (min-width: 768px) { #newer { padding-inline: max(var(--s8), (100% - var(--page)) / 2); } }
 @media (max-width: 767px) { .off-b .btn { flex: 1 1 auto; } .sure .off-b { flex-direction: column-reverse; } }
 
 /* ---------- subject page ---------- */

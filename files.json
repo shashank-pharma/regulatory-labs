@@ -1,5 +1,5 @@
 {
-"v": "052b4d22b59b4049",
+"v": "29bc0b30c86f7652",
 "app": {
 "LICENSE-CONTENT.txt": [
 "ab9cece14b0fe89e",
@@ -34,8 +34,8 @@
 9650
 ],
 "index.html": [
-"9e57e588ab000596",
-11001
+"2f0697669890ddb6",
+11000
 ],
 "manifest.webmanifest": [
 "1d906a840fabb174",
@@ -50,8 +50,8 @@
 19261
 ],
 "player/css/pages.css": [
-"cb27b523a7f87524",
-18589
+"00d9fc446af600ee",
+18995
 ],
 "player/css/tokens.css": [
 "f135e961120f910a",
@@ -94,8 +94,8 @@
 2367
 ],
 "player/js/offline.js": [
-"1e1cafc91a9bf4de",
-7936
+"0563e23817b8c43a",
+10487
 ],
 "player/js/pages.js": [
 "39f7264d6149ffc2",

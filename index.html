@@ -21,6 +21,7 @@ addEventListener("beforeinstallprompt", e => { e.preventDefault(); globalThis.as
 <body>
 <div id="site">
   <a class="skip" id="skip" href="#subjects">Skip to subjects</a>
+  <section class="off" id="newer" aria-label="New version" role="status" hidden></section>
   <header class="head">
     <a class="logo" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M5.6 15.4 18.4 8.6"/></svg>Regulatory Labs</a>
     <nav class="wide" aria-label="Main"><a href="#subjects">Subjects</a><a href="#get">Get the app</a><a href="#about">About</a></nav>
@@ -31,8 +32,6 @@ addEventListener("beforeinstallprompt", e => { e.preventDefault(); globalThis.as
     <nav aria-label="Main"><a href="#subjects">Subjects</a><a href="#get">Get the app</a><a href="#about">About</a></nav>
   </dialog>
   <p class="note" id="note" role="status"><span class="wait">Opening the films</span></p>
-
-  <section class="off" id="newer" aria-label="New version" role="status" hidden></section>
 
   <main id="home">
     <section class="hero">
